@@ -1,0 +1,20 @@
+# captured_utc: 2026-12-15T18:29:19Z
+# command: vastai show instances
+╭────────── Filterable Values ──────────╮
+│ --status:       running               │
+│ --verification: verified              │
+│ --gpu-name:     RTX 3090  ·  RTX 4090 │
+╰───────────────────────────────────────╯
+
+╭──────────────── Results Summary ────────────────╮
+│ Total: 2 instances                              │
+│ Labels: hw-16a-practice: 1  ·  hw-16b-r4hadj: 1 │
+╰─────────────────────────────────────────────────╯
+ ╔══════╤═════════╤═══════════╤═══════════════╤═════════╤══════════════════════ 
+ ║  ID  │ Status  │   Label   │      GPU      │  $/hr   │             Image     
+ ╟──────┼─────────┼───────────┼───────────────┼─────────┼────────────────────── 
+ ║ 660… │ running │ hw-16a-p… │ 2x RTX 3090 … │ $0.4600 │ pytorch/pytorch:2.7.1 
+ ║ 660… │ running │ hw-16b-r… │ 2x RTX 4090 … │ $0.8489 │ pytorch/pytorch:2.7.1 
+ ╚══════╧═════════╧═══════════╧═══════════════╧═════════╧══════════════════════ 
+                                                                                
+ Columns hidden to fit terminal width: Disk  ·  use --cols to customize (see --
