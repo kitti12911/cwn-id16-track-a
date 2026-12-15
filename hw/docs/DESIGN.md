@@ -237,7 +237,7 @@ file=<JPG หรือ PNG 1 ไฟล์ ≤ 5 MB พร้อมชื่อ�
 
 - `boxes` = ทุกกรอบที่ `conf` ≥ 0.10 · `conf` ทศนิยม 4 ตำแหน่ง · `xyxy` เป็นพิกเซลของภาพต้นฉบับ · `cls` เป็น `RBC` ·
   `WBC` · `Platelets`
-- `conf_threshold` = ค่าเดียวที่เลือกจาก validation และใช้ตลอด (0.10–0.90) ค่าจริง `{{CONF_THRESHOLD}}` จาก
+- `conf_threshold` = ค่าเดียวที่เลือกจาก validation และใช้ตลอด (0.10–0.90) ค่าจริง `0.25` จาก
   `train-config.json`
 - เว็บคิด `answer` = จำนวนกรอบที่ `conf` ≥ `conf_threshold` ต่อคลาส → `{"rbc": 1, "wbc": 1, "plt": 0}`
   (เทียบเป็นจำนวนเต็ม × 10⁴ เพื่อเลี่ยงทศนิยมคลาดเคลื่อน)

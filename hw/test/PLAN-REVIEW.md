@@ -2,7 +2,7 @@
 
 | เรื่อง | ค่า |
 | --- | --- |
-| เอกสารที่ตรวจ | [TEST-PLAN.md](TEST-PLAN.md) รุ่นที่ส่งตรวจ sha256 `ff1ca247e71d6de1…` (ก่อนแก้) · commit `{{PLAN_COMMIT}}` |
+| เอกสารที่ตรวจ | [TEST-PLAN.md](TEST-PLAN.md) รุ่นที่ส่งตรวจ sha256 `ff1ca247e71d6de1…` (ก่อนแก้) · commit `80080d8` (commit แรกที่มีไฟล์นี้ เป็นฉบับแก้ตามผลตรวจแล้ว) |
 | ผู้เขียน Test Plan | Claude Code · บัญชี Claude ของผู้สอบ (แอป Claude Code บนเครื่อง · Opus 5.5) (ค่าย Anthropic) |
 | ผู้ตรวจ | Codex CLI · บัญชี `cyolo1` (ค่าย OpenAI) · โมเดล `gpt-6.1-terra` effort `xhigh` |
 | หลักฐานว่าต่างค่าย | บรรทัดใน `hw/agent-team/ledger.jsonl`: run `r20261215-164614-pnb` node `d3_review_16a` (`"account": "cyolo1", "cli": "codex"`) · สำเนาใน `hw/agent-team/d3-review/` (บัญชีและ CLI ของผู้เขียนกับผู้ตรวจ) |

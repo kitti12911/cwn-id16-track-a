@@ -1,6 +1,6 @@
 # Test Report · BloodCount (ข้อ 9)
 
-**รอบที่รัน:** 2026-12-15 15:10 UTC · 11.8 นาที · Playwright 48 ข้อ (โหมดจำลอง) · **commit:** `{{COMMIT}}` · **โหมด:** `AI_MODE=mock` · `PROBLEM=09` · `BUG_MODE=0` (TC-GPU-1
+**รอบที่รัน:** 2026-12-15 15:10 UTC · 11.8 นาที · Playwright 48 ข้อ (โหมดจำลอง) · **commit:** `7907852` · **โหมด:** `AI_MODE=mock` · `PROBLEM=09` · `BUG_MODE=0` (TC-GPU-1
 รันในโหมด GPU ระยะ C1)
 **คำสั่ง:** `cd hw/test/e2e && npx playwright test --reporter=list,json` · ผลดิบ `test/evidence/results.json`  
 **แผน:** [TEST-PLAN.md](TEST-PLAN.md) · GIF ทุกข้อใน `hw/evidence/gif/` (10 fps · กว้าง 960 px · ≤ 3 MB · ≤ 20 วินาที)
