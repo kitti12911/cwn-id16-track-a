@@ -40,6 +40,10 @@ LEVELS_A=(1 2 4 8 16 32 48 64 96 128 192 256)
 SEED=4230798735                              # int(sha256(NONCE)[:8], 16), the brief's formula (train_yolo computes it too)
 # decisions/train-settings.md, word for word: 1 GPU (device 0, no DDP) · Ultralytics default augmentations
 TRAIN_MAX_MIN=47                             # internal stop; phase limit 60 (K5 / M2a)
+# PRACTICE=1 (dress rehearsal only, never on the real run): recorder --no-push into a local repo, short train,
+# few load levels. Overrides: TRAIN_MAX_MIN · LEVELS="1 8 64"
+PRACTICE=${PRACTICE:-0}
+if [ "$PRACTICE" = 1 ]; then TRAIN_MAX_MIN=${PRACTICE_TRAIN_MIN:-6}; LEVELS_A=(${LEVELS:-1 8 64}); fi
 TRAIN_ARGS=(--problem "$PROBLEM" --model yolo11s.pt --device 0 --imgsz "$IMGSZ" --batch 32 --nbs 64 --epochs 40
             --optimizer auto --patience 100 --workers 8 --conf-threshold auto --reserve-s 180 --no-download)
 
@@ -118,8 +122,11 @@ recorder_iid() {                             # Vast instance id: env, else the c
 }
 recorder_start() {   # recorder_start [instance_id]
   local extra=(); [ -n "${1:-}" ] && extra=(--instance-id "$1")
-  cd "$HOME" && nohup "$SYS_PY" "$T0DIR/recorder.py" --nonce "$NONCE" --examinee "$EXAMINEE" \
-    --repo "$EVID" --watch "$RES" --phase-file "$HW/PHASE" "${extra[@]}" > "$HOME/recorder.log" 2>&1 &
+  [ "$PRACTICE" = 1 ] && extra+=(--no-push)
+  # exec: the background subshell BECOMES the recorder (right pid in recorder.pid, and it does not keep the
+  # step's `| tee` pipe open, which made the step hang in the 15 Dec practice run)
+  ( cd "$HOME" || exit 1; exec nohup "$SYS_PY" "$T0DIR/recorder.py" --nonce "$NONCE" --examinee "$EXAMINEE" \
+    --repo "$EVID" --watch "$RES" --phase-file "$HW/PHASE" "${extra[@]}" > "$HOME/recorder.log" 2>&1 < /dev/null ) &
   echo $! > "$ST/recorder.pid"
   for _ in $(seq 1 30); do [ -s "$HOME/recorder.log" ] && break; sleep 1; done
   say "recorder pid $(cat "$ST/recorder.pid"): $(head -1 "$HOME/recorder.log")"
@@ -131,6 +138,10 @@ recorder_stop() {    # kill <pid> (TERM, never -9) and wait for the final push l
   grep "exit on signal" "$HOME/recorder.log" | tail -1
 }
 do_recorder() {      # phase setup · ~2 min · recorder FIRST, then the dashboard stats server
+  if [ "$PRACTICE" = 1 ] && [ ! -d "$EVID/.git" ]; then      # local repo only, nothing is pushed
+    mkdir -p "$LIVE" && git -C "$EVID" init -q -b evidence-live && echo "$TAG" > "$LIVE/TAG"
+    git -C "$EVID" add -A && git -C "$EVID" -c user.name=practice -c user.email=practice@local commit -q -m practice
+  fi
   if [ ! -d "$EVID/.git" ]; then
     [ -n "${GH_EVIDENCE_TOKEN:-}" ] && [ -n "${EVIDENCE_REPO:-}" ] || die "export GH_EVIDENCE_TOKEN and EVIDENCE_REPO=<owner>/<repo> first"
     ( hidekey; git clone -q --branch evidence-live --single-branch \
@@ -150,14 +161,16 @@ do_recorder() {      # phase setup · ~2 min · recorder FIRST, then the dashboa
   fi
   say "waiting for the first push of evidence-live (up to 3 min)"
   for _ in $(seq 1 90); do grep -q "push: " "$HOME/recorder.log" && break; sleep 2; done
-  grep "push: " "$HOME/recorder.log" | tail -1 | grep -q "push: ok" || die "first push not ok: $(grep 'push: ' "$HOME/recorder.log" | tail -1)"
+  local want="push: ok"; [ "$PRACTICE" = 1 ] && want="push: commit-only"
+  grep "push: " "$HOME/recorder.log" | tail -1 | grep -q "$want" || die "first push not ok: $(grep 'push: ' "$HOME/recorder.log" | tail -1)"
   say "recorder pushed: $(grep 'push: ' "$HOME/recorder.log" | tail -1)"
   [ -s "$LIVE/vast_instance_start.json" ] || say "WARNING: put the scrubbed vast_instance_start.json into $LIVE/ (RUNBOOK §1)"
 }
 
 stats_up() {         # dashboard data on 127.0.0.1:9100 (read only), for the Mac tunnel · never fails the step
   curl -sf -o /dev/null --max-time 2 http://127.0.0.1:9100/health && return 0
-  (cd "$APP" && nohup "$PY" -m ai.common.stats_server --hidden "$HIDDEN" > "$LOGS/stats_server.log" 2>&1 & echo $! > "$ST/stats.pid")
+  ( cd "$APP" || exit 1; exec nohup "$PY" -m ai.common.stats_server --hidden "$HIDDEN" > "$LOGS/stats_server.log" 2>&1 < /dev/null ) &
+  echo $! > "$ST/stats.pid"
   sleep 3
   if curl -sf -o /dev/null --max-time 2 http://127.0.0.1:9100/health; then say "stats_server up on :9100 (pid $(cat "$ST/stats.pid"))"
   else say "WARNING: stats_server not up, see $LOGS/stats_server.log (dashboard panels 2-4 stay empty)"; fi
@@ -210,7 +223,10 @@ EOF
 import csv, hashlib, os, sys
 d, n = sys.argv[1], int(sys.argv[2])
 rows = list(csv.DictReader(open(os.path.join(d, "manifest.csv"), newline="")))
-bad = [r["id"] for r in rows if hashlib.sha256(open(os.path.join(d, r["id"]), "rb").read()).hexdigest() != r["sha256"]]
+def f(i):   # manifest ids have no extension; the zip holds <id>.jpg (15 Dec practice run)
+    m = [x for x in os.listdir(d) if x == i or os.path.splitext(x)[0] == i]
+    return os.path.join(d, m[0]) if len(m) == 1 else None
+bad = [r["id"] for r in rows if not f(r["id"]) or hashlib.sha256(open(f(r["id"]), "rb").read()).hexdigest() != r["sha256"]]
 print("hidden_eval items", len(rows), "sha mismatches", len(bad)); sys.exit(0 if len(rows) == n and not bad else 1)
 EOF
   k6_check || die "K6: split.json shares a sha256 with the hidden set or the Roboflow test split (see $LOGS/k6_check.txt): drop those ids from train/val, say so in DATA-CARD.md, never train on them"
@@ -317,7 +333,8 @@ do_serve() {         # phase serve · ~10-15 min, mostly by hand on the Mac (C1 
   bash "$CL" status
   local code img; code=$(curl -s -o /dev/null -w "%{http_code}" -X POST http://127.0.0.1:8080/v1/detect)
   say "no key -> HTTP $code (want 401)"; [ "$code" = 401 ] || die "NGINX does not reject a request without the key"
-  img="$HIDDEN/$(sed -n 2p "$HIDDEN/manifest.csv" | cut -d, -f1)"
+  img=$(sed -n 2p "$HIDDEN/manifest.csv" | cut -d, -f1); for c in "$HIDDEN/$img" "$HIDDEN/$img".*; do [ -f "$c" ] && { img=$c; break; }; done   # manifest ids have no extension
+  [ -f "$img" ] || die "no hidden image for the probe"
   code=$( (hidekey; curl -s -o "$LOGS/serve_probe.json" -D "$LOGS/serve_probe.hdr" -w "%{http_code}" \
             -H @<(printf 'Authorization: Bearer %s\n' "$(cat "$KEY_FILE")") -F "file=@$img" http://127.0.0.1:8080/v1/detect) )
   say "with key -> HTTP $code · $(grep -i '^x-upstream' "$LOGS/serve_probe.hdr" | tr -d '\r')"; [ "$code" = 200 ] || die "probe failed"
