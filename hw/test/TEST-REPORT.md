@@ -10,10 +10,10 @@
 | เรื่อง | ค่า |
 | --- | --- |
 | Test Case ทั้งหมด | 49 |
-| ผ่าน | 48 |
-| ไม่ผ่าน | 0 (เว็บผิด 0 · แผนผิด 0 · สคริปต์ผิด 0) · รอโหมด GPU 1 (TC-GPU-1) |
+| ผ่าน | 49 (48 โหมดจำลอง + TC-GPU-1 โหมด GPU) |
+| ไม่ผ่าน | 0 (เว็บผิด 0 · แผนผิด 0 · สคริปต์ผิด 0) · รอ 0 |
 | Test Case ขั้นต่ำของโจทย์ (EC-1) | 20 / 20 |
-| ขนาด GIF รวม (EC-6) | 45.3 MB (เพดาน 90 MB) |
+| ขนาด GIF รวม (EC-6) | TC 49 ไฟล์ 47.5 MB · รวม `gpu-*.gif` 56.1 MB (เพดาน 90 MB · ทุกไฟล์ < 3 MB) |
 
 สาเหตุของข้อที่ไม่ผ่าน: **เว็บผิด** = เว็บทำต่างจาก Requirement · **แผนผิด** = ผลที่คาดใน Test Plan ผิด · **สคริปต์ผิด**
 = สคริปต์ Playwright ผิดหรือไม่เสถียร
@@ -70,10 +70,10 @@
 | TC-LB-1 | กระจายงาน 2 upstream | `upstream-row` 2 แถว `data-count` > 0 · `logs/nginx_access.log` มี 2 upstream และช่องสุดท้าย = `STUDENT_TAG` | ตรงตามที่คาด | ผ่าน | — | [TC-LB-1.gif](../evidence/gif/TC-LB-1.gif) |
 | TC-FO-1 | Failover โหมดจำลอง | 20 รายการสถานะสุดท้ายไม่มี `ERROR` · `mock-ai-1` เป็น `down` | ตรงตามที่คาด | ผ่าน | — | [TC-FO-1.gif](../evidence/gif/TC-FO-1.gif) |
 | TC-BUG-1 | `BUG_MODE=1` ถูกจับได้ | ไม่ผ่าน ≥ 3 กติกาในกลุ่ม R1–R4 · G3–G6 | กติกาที่ไม่ผ่านเมื่อ `BUG_MODE=1`: G3 G4 G6 (3 กติกา) | ผ่าน | — | [TC-BUG-1.gif](../evidence/gif/TC-BUG-1.gif) |
-| TC-GPU-1 | เว็บ → NGINX → 2 GPU (ระยะ C1) | สถานะครบ 10 · `data-request-id` ทั้ง 10 พบใน `results/serving/nginx_access.log` · upstream มีทั้ง `81xx` และ `82xx` · `build-stamp` แสดง `gpu` และ instance id | รอระยะ C1 (โหมด GPU) | รอ | — | [TC-GPU-1.gif](../evidence/gif/TC-GPU-1.gif) |
+| TC-GPU-1 | เว็บ → NGINX → 2 GPU (ระยะ C1) | สถานะครบ 10 · `data-request-id` ทั้ง 10 พบใน `results/serving/nginx_access.log` · upstream มีทั้ง `81xx` และ `82xx` · `build-stamp` แสดง `gpu` และ instance id | สถานะครบ 10 / 10 · `request_id` พบใน `nginx_access.log` 10 / 10 · ทั้ง 2 กลุ่ม GPU · `build-stamp` `gpu` · `vast 66058369` (รัน 2026-12-15 17:42 UTC) | ผ่าน | — | [TC-GPU-1.gif](../evidence/gif/TC-GPU-1.gif) |
 
 ## 3. ข้อที่ไม่ผ่านและการแก้
 
 | รหัส | สาเหตุ | รายละเอียด | การแก้ · commit | ผลรันซ้ำ |
 | --- | --- | --- | --- | --- |
-| — | ผ่านทุกข้อ | ทุก Test Case ที่รันในโหมดจำลองผ่านในรอบแรก ไม่มีข้อที่ต้องจัดเป็น เว็บผิด / แผนผิด / สคริปต์ผิด · TC-GPU-1 รันในระยะ C1 | — | — |
+| — | ผ่านทุกข้อ | ทุก Test Case ที่รันในโหมดจำลองผ่านในรอบแรก ไม่มีข้อที่ต้องจัดเป็น เว็บผิด / แผนผิด / สคริปต์ผิด · TC-GPU-1 รันในระยะ C1 บนเครื่องจริง 2026-12-15 17:42 UTC ผ่านรอบแรก ([E2E.md](../results/deploy/E2E.md) · GIF เดียวกับ `gpu-e2e.gif`) | — | — |

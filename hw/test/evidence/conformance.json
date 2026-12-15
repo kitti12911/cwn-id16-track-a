@@ -1,0 +1,1239 @@
+{
+  "config": {
+    "argv": [
+      "/usr/bin/node",
+      "/workspace/plans/repo-16a/hw/app/tests/conformance/node_modules/.bin/playwright",
+      "test"
+    ],
+    "configFile": "/workspace/plans/repo-16a/hw/app/tests/conformance/playwright.config.ts",
+    "rootDir": "/workspace/plans/repo-16a/hw/app/tests/conformance",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": "/workspace/plans/repo-16a/hw/app/tests/conformance/global-setup.ts",
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/workspace/plans/repo-16a/hw/app/tests/conformance/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/workspace/plans/repo-16a/hw/app/tests/conformance",
+        "testIgnore": [],
+        "testMatch": [
+          "/.*\\.spec\\.ts$/"
+        ],
+        "timeout": 300000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/workspace/plans/repo-16a/hw/app/tests/conformance/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "/workspace/plans/repo-16a/hw/app/tests/conformance",
+        "snapshotDir": "/workspace/plans/repo-16a/hw/app/tests/conformance",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 300000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3430",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "video": "off",
+          "browserName": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "v.spec.ts",
+      "file": "v.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "V1 health · 4 logins · wrong password · normal item OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 18172,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "[conformance] problem 09 BloodCount · track A · image · http://127.0.0.1:3430\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T20:04:44.375Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b673dbbbdf59e7841be1-d0a6633237322c82f25b",
+          "file": "v.spec.ts",
+          "line": 350,
+          "column": 5
+        },
+        {
+          "title": "V2 R1 edge values (adapter boundaryCases)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3060,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T20:05:02.937Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b673dbbbdf59e7841be1-5ab8dd34755212828b3f",
+          "file": "v.spec.ts",
+          "line": 384,
+          "column": 7
+        },
+        {
+          "title": "V3 R2 edge values (adapter boundaryCases)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3018,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T20:05:06.006Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b673dbbbdf59e7841be1-7f155e06bd0b3f8a3b6e",
+          "file": "v.spec.ts",
+          "line": 384,
+          "column": 7
+        },
+        {
+          "title": "V4 R3 edge values (adapter boundaryCases)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3061,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T20:05:09.033Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b673dbbbdf59e7841be1-5a6012cea413071dc408",
+          "file": "v.spec.ts",
+          "line": 384,
+          "column": 7
+        },
+        {
+          "title": "V5 R4 edge values (adapter boundaryCases)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3084,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T20:05:12.110Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b673dbbbdf59e7841be1-46d6f0b1a7cd06dfc3ac",
+          "file": "v.spec.ts",
+          "line": 384,
+          "column": 7
+        },
+        {
+          "title": "V6 G7 several conditions → most important status",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3017,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T20:05:15.208Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b673dbbbdf59e7841be1-9a69d4353f27b0eedd0f",
+          "file": "v.spec.ts",
+          "line": 390,
+          "column": 5
+        },
+        {
+          "title": "V7 G1 batch 30 / 31 · G2 item at the limit / over",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 600000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                },
+                {
+                  "type": "note",
+                  "description": "batch of 30 final after 1.9 s"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6974,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T20:05:18.235Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    },
+                    {
+                      "type": "note",
+                      "description": "batch of 30 final after 1.9 s"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b673dbbbdf59e7841be1-30c0a9e36d7f1b75e1a9",
+          "file": "v.spec.ts",
+          "line": 394,
+          "column": 5
+        },
+        {
+          "title": "V8 G3 urgent 5 accepted · 6 rejected · data-urgent",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4738,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T20:05:25.220Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b673dbbbdf59e7841be1-3e743bcd1a66310f094d",
+          "file": "v.spec.ts",
+          "line": 399,
+          "column": 5
+        },
+        {
+          "title": "V9 G4 urgent 4 : normal 1 by data-seq",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                },
+                {
+                  "type": "note",
+                  "description": "pick order by data-seq: UUUUNUUUUNUUNNNNNNNN"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5670,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T20:05:29.968Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    },
+                    {
+                      "type": "note",
+                      "description": "pick order by data-seq: UUUUNUUUUNUUNNNNNNNN"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b673dbbbdf59e7841be1-93aff30b49c05e81a4a2",
+          "file": "v.spec.ts",
+          "line": 403,
+          "column": 5
+        },
+        {
+          "title": "V10 G5 fail2 → 3 attempts OK · poison → ERROR 3 attempts",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7240,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T20:05:35.650Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b673dbbbdf59e7841be1-bcba5d681bad1ebacfb3",
+          "file": "v.spec.ts",
+          "line": 407,
+          "column": 5
+        },
+        {
+          "title": "V11 G6 200 pending accepted · 201 → 429 Retry-After 60 · urgent accepted",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 600000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8669,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T20:05:42.904Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b673dbbbdf59e7841be1-e333489db20cc8380eab",
+          "file": "v.spec.ts",
+          "line": 411,
+          "column": 5
+        },
+        {
+          "title": "V12 G8 override: reviewer only · reason 9 / 10 / 11 · original status kept",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                },
+                {
+                  "type": "note",
+                  "description": "override replay: staff1 HTTP 403 · reviewer HTTP 200 → WARN (replay valid)"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9118,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T20:05:51.587Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    },
+                    {
+                      "type": "note",
+                      "description": "override replay: staff1 HTTP 403 · reviewer HTTP 200 → WARN (replay valid)"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b673dbbbdf59e7841be1-682b9fa3fc20f895a8ae",
+          "file": "v.spec.ts",
+          "line": 416,
+          "column": 5
+        },
+        {
+          "title": "V13 (1) G9 G10 ok_rate and red at 3 edge values · INVALID / ERROR not counted · follows override",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 900000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 15915,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T20:06:00.720Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b673dbbbdf59e7841be1-47d9b976d90eac6c85e8",
+          "file": "v.spec.ts",
+          "line": 465,
+          "column": 5
+        },
+        {
+          "title": "V13 (2) G11 CSV columns and numbers match report-row",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8387,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T20:06:16.647Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b673dbbbdf59e7841be1-70c2e919ebe15e4d944b",
+          "file": "v.spec.ts",
+          "line": 538,
+          "column": 5
+        },
+        {
+          "title": "V14 G12 staff2 cannot see U1 · admin1 cannot submit / override · staff1 cannot open /telemetry",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                },
+                {
+                  "type": "note",
+                  "description": "submit replay: admin1 HTTP 403 · staff1 HTTP 200 → rows 5 (5 = replay valid)"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 12733,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T20:06:25.046Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    },
+                    {
+                      "type": "note",
+                      "description": "submit replay: admin1 HTTP 403 · staff1 HTTP 200 → rows 5 (5 = replay valid)"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b673dbbbdf59e7841be1-ee0537509ee8b786b371",
+          "file": "v.spec.ts",
+          "line": 566,
+          "column": 5
+        },
+        {
+          "title": "V15 30 items → 2 upstream-rows with data-count > 0 · nginx_access.log has 2 upstreams",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                },
+                {
+                  "type": "note",
+                  "description": "telemetry: pending 0 · 172.18.0.2:8201=15/up 172.18.0.4:8101=15/up"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7768,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T20:06:37.791Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    },
+                    {
+                      "type": "note",
+                      "description": "telemetry: pending 0 · 172.18.0.2:8201=15/up 172.18.0.4:8101=15/up"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b673dbbbdf59e7841be1-1c1c14478a15d6dcfee3",
+          "file": "v.spec.ts",
+          "line": 625,
+          "column": 5
+        },
+        {
+          "title": "V16 docker compose stop mock-ai-1 → 20 items all final, none ERROR",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 600000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 23195,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T20:06:45.570Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b673dbbbdf59e7841be1-867a9128c5b3c5322143",
+          "file": "v.spec.ts",
+          "line": 663,
+          "column": 5
+        },
+        {
+          "title": "V18 batch-summary: counts per status + top 3 summaries (06 TC-SUM-1)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                },
+                {
+                  "type": "skip",
+                  "description": "problem 09 has no batch detail page rule",
+                  "location": {
+                    "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                    "line": 712,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 10,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T20:07:08.778Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    },
+                    {
+                      "type": "skip",
+                      "description": "problem 09 has no batch detail page rule",
+                      "location": {
+                        "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                        "line": 712,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "b673dbbbdf59e7841be1-e680dfdfff59b07fa72b",
+          "file": "v.spec.ts",
+          "line": 711,
+          "column": 5
+        },
+        {
+          "title": "V17 BUG_MODE=1 → at least 3 rules (R1–R4, G3–G6) fail",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 3600000,
+              "annotations": [
+                {
+                  "type": "serial",
+                  "location": {
+                    "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                    "line": 0,
+                    "column": 0
+                  }
+                },
+                {
+                  "type": "note",
+                  "description": "BUG_MODE=1 R1: pass"
+                },
+                {
+                  "type": "note",
+                  "description": "BUG_MODE=1 R2: pass"
+                },
+                {
+                  "type": "note",
+                  "description": "BUG_MODE=1 R3: pass"
+                },
+                {
+                  "type": "note",
+                  "description": "BUG_MODE=1 R4: pass"
+                },
+                {
+                  "type": "note",
+                  "description": "BUG_MODE=1 G3: FAIL · urgent batch of 6: accepted (HTTP 200), must be rejected | rows with data-urgent=true: 11, expected 5 | slide_g3u6001.jpg: saved from the rejected urgent batch of 6 | slide_g3u6002.jpg: saved from the rejected urgent batch of 6 | slide_g3u6003.jpg: saved from the rejected urgent batch of 6 | slide_g3u6004.jpg: saved from the rejected urgent batch of 6 | slide_g3u6005.jpg: saved from the rejected urgent batch of 6 | slide_g3u6006.jpg: saved from the rejected urgent batch of 6"
+                },
+                {
+                  "type": "note",
+                  "description": "pick order by data-seq: UUUUUNUUUUUNNNNNNNNN"
+                },
+                {
+                  "type": "note",
+                  "description": "BUG_MODE=1 G4: FAIL · 5 urgent in a row (seq 5) while a normal item was waiting: UUUUUNUUUUUNNNNNNNNN"
+                },
+                {
+                  "type": "note",
+                  "description": "BUG_MODE=1 G5: pass"
+                },
+                {
+                  "type": "note",
+                  "description": "BUG_MODE=1 G6: FAIL · P + n = 201 accepted (HTTP 200), must be 429 | rows: 206, expected 205 (201st item saved?) | slide_g6n201.jpg saved from the rejected batch"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 48188,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "[V17] rules failing with BUG_MODE=1: G3 G4 G6\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T20:07:08.800Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/workspace/plans/repo-16a/hw/app/tests/conformance/v.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    },
+                    {
+                      "type": "note",
+                      "description": "BUG_MODE=1 R1: pass"
+                    },
+                    {
+                      "type": "note",
+                      "description": "BUG_MODE=1 R2: pass"
+                    },
+                    {
+                      "type": "note",
+                      "description": "BUG_MODE=1 R3: pass"
+                    },
+                    {
+                      "type": "note",
+                      "description": "BUG_MODE=1 R4: pass"
+                    },
+                    {
+                      "type": "note",
+                      "description": "BUG_MODE=1 G3: FAIL · urgent batch of 6: accepted (HTTP 200), must be rejected | rows with data-urgent=true: 11, expected 5 | slide_g3u6001.jpg: saved from the rejected urgent batch of 6 | slide_g3u6002.jpg: saved from the rejected urgent batch of 6 | slide_g3u6003.jpg: saved from the rejected urgent batch of 6 | slide_g3u6004.jpg: saved from the rejected urgent batch of 6 | slide_g3u6005.jpg: saved from the rejected urgent batch of 6 | slide_g3u6006.jpg: saved from the rejected urgent batch of 6"
+                    },
+                    {
+                      "type": "note",
+                      "description": "pick order by data-seq: UUUUUNUUUUUNNNNNNNNN"
+                    },
+                    {
+                      "type": "note",
+                      "description": "BUG_MODE=1 G4: FAIL · 5 urgent in a row (seq 5) while a normal item was waiting: UUUUUNUUUUUNNNNNNNNN"
+                    },
+                    {
+                      "type": "note",
+                      "description": "BUG_MODE=1 G5: pass"
+                    },
+                    {
+                      "type": "note",
+                      "description": "BUG_MODE=1 G6: FAIL · P + n = 201 accepted (HTTP 200), must be 429 | rows: 206, expected 205 (201st item saved?) | slide_g6n201.jpg saved from the rejected batch"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b673dbbbdf59e7841be1-d39e64cab27aa1d587e8",
+          "file": "v.spec.ts",
+          "line": 751,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-15T20:04:43.011Z",
+    "duration": 194201.799,
+    "expected": 18,
+    "skipped": 1,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
