@@ -1,0 +1,14 @@
+names:
+- Platelets
+- RBC
+- WBC
+nc: 3
+roboflow:
+  license: CC BY 4.0
+  project: bccd-ouzjz
+  url: https://universe.roboflow.com/roboflow-100/bccd-ouzjz/dataset/2
+  version: 2
+  workspace: roboflow-100
+test: ../test/images
+train: ../train/images
+val: ../valid/images

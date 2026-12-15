@@ -1,0 +1,179 @@
+{
+  "tag": "hw-16a-j6fpzs",
+  "weights": "best.pt",
+  "split": "val",
+  "metric": "status_agreement",
+  "selected": 0.25,
+  "table": [
+    {
+      "conf_threshold": 0.1,
+      "n": 73,
+      "agree": 65,
+      "status_agreement": 89.0,
+      "wape_rbc": 89.5,
+      "wape_wbc": 2.8,
+      "wape_plt": 44.7,
+      "acc_wbc": 97.3
+    },
+    {
+      "conf_threshold": 0.15,
+      "n": 73,
+      "agree": 66,
+      "status_agreement": 90.4,
+      "wape_rbc": 72.9,
+      "wape_wbc": 2.8,
+      "wape_plt": 38.2,
+      "acc_wbc": 97.3
+    },
+    {
+      "conf_threshold": 0.2,
+      "n": 73,
+      "agree": 66,
+      "status_agreement": 90.4,
+      "wape_rbc": 62.4,
+      "wape_wbc": 2.8,
+      "wape_plt": 39.5,
+      "acc_wbc": 97.3
+    },
+    {
+      "conf_threshold": 0.25,
+      "n": 73,
+      "agree": 66,
+      "status_agreement": 90.4,
+      "wape_rbc": 52.7,
+      "wape_wbc": 2.8,
+      "wape_plt": 42.1,
+      "acc_wbc": 97.3
+    },
+    {
+      "conf_threshold": 0.3,
+      "n": 73,
+      "agree": 65,
+      "status_agreement": 89.0,
+      "wape_rbc": 43.7,
+      "wape_wbc": 2.8,
+      "wape_plt": 39.5,
+      "acc_wbc": 97.3
+    },
+    {
+      "conf_threshold": 0.35,
+      "n": 73,
+      "agree": 65,
+      "status_agreement": 89.0,
+      "wape_rbc": 34.8,
+      "wape_wbc": 2.8,
+      "wape_plt": 38.2,
+      "acc_wbc": 97.3
+    },
+    {
+      "conf_threshold": 0.4,
+      "n": 73,
+      "agree": 64,
+      "status_agreement": 87.7,
+      "wape_rbc": 28.7,
+      "wape_wbc": 2.8,
+      "wape_plt": 36.8,
+      "acc_wbc": 97.3
+    },
+    {
+      "conf_threshold": 0.45,
+      "n": 73,
+      "agree": 63,
+      "status_agreement": 86.3,
+      "wape_rbc": 26.6,
+      "wape_wbc": 2.8,
+      "wape_plt": 34.2,
+      "acc_wbc": 97.3
+    },
+    {
+      "conf_threshold": 0.5,
+      "n": 73,
+      "agree": 60,
+      "status_agreement": 82.2,
+      "wape_rbc": 24.3,
+      "wape_wbc": 2.8,
+      "wape_plt": 35.5,
+      "acc_wbc": 97.3
+    },
+    {
+      "conf_threshold": 0.55,
+      "n": 73,
+      "agree": 59,
+      "status_agreement": 80.8,
+      "wape_rbc": 23.7,
+      "wape_wbc": 2.8,
+      "wape_plt": 36.8,
+      "acc_wbc": 97.3
+    },
+    {
+      "conf_threshold": 0.6,
+      "n": 73,
+      "agree": 54,
+      "status_agreement": 74.0,
+      "wape_rbc": 25.5,
+      "wape_wbc": 2.8,
+      "wape_plt": 46.1,
+      "acc_wbc": 97.3
+    },
+    {
+      "conf_threshold": 0.65,
+      "n": 73,
+      "agree": 46,
+      "status_agreement": 63.0,
+      "wape_rbc": 28.0,
+      "wape_wbc": 2.8,
+      "wape_plt": 48.7,
+      "acc_wbc": 97.3
+    },
+    {
+      "conf_threshold": 0.7,
+      "n": 73,
+      "agree": 38,
+      "status_agreement": 52.1,
+      "wape_rbc": 35.4,
+      "wape_wbc": 2.8,
+      "wape_plt": 80.3,
+      "acc_wbc": 97.3
+    },
+    {
+      "conf_threshold": 0.75,
+      "n": 73,
+      "agree": 24,
+      "status_agreement": 32.9,
+      "wape_rbc": 45.1,
+      "wape_wbc": 2.8,
+      "wape_plt": 98.7,
+      "acc_wbc": 97.3
+    },
+    {
+      "conf_threshold": 0.8,
+      "n": 73,
+      "agree": 10,
+      "status_agreement": 13.7,
+      "wape_rbc": 64.5,
+      "wape_wbc": 2.8,
+      "wape_plt": 100.0,
+      "acc_wbc": 97.3
+    },
+    {
+      "conf_threshold": 0.85,
+      "n": 73,
+      "agree": 4,
+      "status_agreement": 5.5,
+      "wape_rbc": 84.4,
+      "wape_wbc": 19.4,
+      "wape_plt": 100.0,
+      "acc_wbc": 80.8
+    },
+    {
+      "conf_threshold": 0.9,
+      "n": 73,
+      "agree": 1,
+      "status_agreement": 1.4,
+      "wape_rbc": 99.8,
+      "wape_wbc": 83.3,
+      "wape_plt": 100.0,
+      "acc_wbc": 19.2
+    }
+  ]
+}

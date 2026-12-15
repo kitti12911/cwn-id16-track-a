@@ -1,0 +1,26 @@
+{
+  "tag": "hw-16a-j6fpzs",
+  "base_model": "yolo11s.pt",
+  "train_seconds": 95.6,
+  "best_epoch": 36,
+  "files": [
+    {
+      "name": "best.pt",
+      "sha256": "99de7c042aad002736967047bc957759b46f4a95ebf66f8d2d70d13d744bfbe9",
+      "bytes": 19164250
+    },
+    {
+      "name": "baseline.pt",
+      "sha256": "279c450395f3fca62ad1357ed874765a464c3b38aa71be6049028c69365607b9",
+      "bytes": 19187854
+    }
+  ],
+  "conf_threshold": 0.25,
+  "image_size": 640,
+  "val_final": {
+    "metrics/precision(B)": 0.85847,
+    "metrics/recall(B)": 0.925,
+    "metrics/mAP50(B)": 0.93515,
+    "metrics/mAP50-95(B)": 0.65867
+  }
+}

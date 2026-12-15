@@ -1,0 +1,138 @@
+{
+  "scene": "e2e",
+  "base": "http://127.0.0.1:3430",
+  "videoStartUtc": "2026-12-15T17:41:56.989Z",
+  "items": [
+    {
+      "item": "eabc3c99.jpg",
+      "status": "OK",
+      "requestId": "a3813e5d13ce3c477e6135a492809bc8",
+      "upstream": "127.0.0.1:8103",
+      "seq": "10"
+    },
+    {
+      "item": "ce082189.jpg",
+      "status": "OK",
+      "requestId": "0735a5104ea993f130834c67add0b3f3",
+      "upstream": "127.0.0.1:8204",
+      "seq": "9"
+    },
+    {
+      "item": "c0769d1b.jpg",
+      "status": "OK",
+      "requestId": "ec569e6061de8f3f7951d397be005b58",
+      "upstream": "127.0.0.1:8204",
+      "seq": "8"
+    },
+    {
+      "item": "b10652db.jpg",
+      "status": "OK",
+      "requestId": "6bb69580e9fcfda81ae27c6fd6d90c38",
+      "upstream": "127.0.0.1:8203",
+      "seq": "7"
+    },
+    {
+      "item": "98c6dfe7.jpg",
+      "status": "OK",
+      "requestId": "d7540dd47bc394e7af87695a96b6a7ec",
+      "upstream": "127.0.0.1:8202",
+      "seq": "6"
+    },
+    {
+      "item": "47c19a32.jpg",
+      "status": "OK",
+      "requestId": "40386831832a9403532ecfc07089f8bf",
+      "upstream": "127.0.0.1:8201",
+      "seq": "5"
+    },
+    {
+      "item": "42603a5d.jpg",
+      "status": "OK",
+      "requestId": "2f4fe39b1e370203874c63b9069a1bf7",
+      "upstream": "127.0.0.1:8104",
+      "seq": "4"
+    },
+    {
+      "item": "1f1301ee.jpg",
+      "status": "OK",
+      "requestId": "61131a0cddef5192c8e1f69e4df08a06",
+      "upstream": "127.0.0.1:8103",
+      "seq": "3"
+    },
+    {
+      "item": "17f1aa80.jpg",
+      "status": "OK",
+      "requestId": "b96b770448c3f542425af6e5e3266bce",
+      "upstream": "127.0.0.1:8102",
+      "seq": "2"
+    },
+    {
+      "item": "147cf2f3.jpg",
+      "status": "OK",
+      "requestId": "94c74b1ae993886f9daca32c530afe97",
+      "upstream": "127.0.0.1:8101",
+      "seq": "1"
+    }
+  ],
+  "upstreams": [
+    {
+      "upstream": "127.0.0.1:8101",
+      "state": "up",
+      "count": 1
+    },
+    {
+      "upstream": "127.0.0.1:8102",
+      "state": "up",
+      "count": 1
+    },
+    {
+      "upstream": "127.0.0.1:8103",
+      "state": "up",
+      "count": 2
+    },
+    {
+      "upstream": "127.0.0.1:8104",
+      "state": "up",
+      "count": 1
+    },
+    {
+      "upstream": "127.0.0.1:8201",
+      "state": "up",
+      "count": 1
+    },
+    {
+      "upstream": "127.0.0.1:8202",
+      "state": "up",
+      "count": 1
+    },
+    {
+      "upstream": "127.0.0.1:8203",
+      "state": "up",
+      "count": 1
+    },
+    {
+      "upstream": "127.0.0.1:8204",
+      "state": "up",
+      "count": 2
+    }
+  ],
+  "gpuGroupsUp": [
+    0,
+    1
+  ],
+  "stamp": {
+    "inView": true,
+    "text": "hw-16a-j6fpzs · gpu · 53b3d8b · vast 66058369 · 2026-12-15 17:42:07 UTC"
+  },
+  "gif": {
+    "file": "gpu-e2e.gif",
+    "bytes": 2829331,
+    "width": 960,
+    "fps": 10,
+    "seconds": 12.9,
+    "frames": 129,
+    "colors": 128,
+    "speed": 1,
+    "problems": []
+  }
+}
