@@ -1,0 +1,2 @@
+- [yolo2 17:02:13] B03: bugs.ts already = BUGS-SECRET (G3 6/5, G4 5/4, G6 201/200); adding tests/unit/bugs.test.ts only
+- [yolo2 17:02:47] B03 done: bugs.ts unchanged (already = BUGS-SECRET G3/G4/G6); added web/tests/unit/bugs.test.ts (12 pass); BUGMODE.md written

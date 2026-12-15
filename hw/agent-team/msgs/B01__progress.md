@@ -1,0 +1,2 @@
+- B01: Required source documents checked; copying shared base and configuring example environment.
+- B01: Base copied; .env.example configured and SKELETON.md written; exclusions verified.

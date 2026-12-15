@@ -1,0 +1,54 @@
+# hw-16a-j6fpzs · repo-root .gitignore (B11 SECURITY-CHECK.md §2). Install: bash hw/app/security/install-root-gitignore.sh <repo>
+# Secrets (−10 per branch, brief L1023)
+.env
+.env.*
+!**/.env.example
+.hwenv
+**/secret/
+**/api_key
+**/api_key.map
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+*storage*state*.json
+*storageState*.json
+vast-state*.json
+.auth/
+# Weights go to the Release hw-final only
+**/weights/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.safetensors
+*.ckpt
+# Hidden set (commit only hw/results/quality/manifest.csv)
+hidden_eval/
+hidden_eval_*.zip
+c1_items/
+datasets/
+# Logs: box logs (~/hw/logs, bundle), app mock-mode logs, recorder.log, raw logs moved out by gz_big
+hw/logs/
+hw/app/logs/*
+!hw/app/logs/.gitkeep
+**/hw-run-copy/
+*.log
+!hw/results/**/*.log
+!hw/app/ai/tests/fixtures/**/*.log
+# Test output, run state, raw logs, build output
+**/fixtures-out/
+test-results/
+playwright-report/
+blob-report/
+bundle-*.tar.gz
+raw_logs/
+hw-run-copy/
+node_modules
+.next/
+.pytest_cache/
+__pycache__/
+.venv/
+venv/
+# Evidence logs in hw/results/serving/ ARE committed (nginx_access.log, nginx_error.log, loadgen_raw.jsonl, or their
+# .gz + .gz.sha256 when > 50 MB, made on the Mac copy only): the !hw/results/**/*.log line above keeps them tracked.

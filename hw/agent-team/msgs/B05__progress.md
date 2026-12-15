@@ -1,0 +1,2 @@
+- [yolo2 19:36:13] B05 min.spec.ts written (21 TCs of 4.1); listing + running
+- [yolo2 19:38:47] B05 done: 21/21 pass on mock stack, ~5.6 s each, 2 webm per test; stack down

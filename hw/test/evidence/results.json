@@ -1,0 +1,2528 @@
+{
+  "config": {
+    "argv": [
+      "/usr/bin/node",
+      "/workspace/plans/repo-16a/hw/app/tests/conformance/node_modules/.bin/playwright",
+      "test"
+    ],
+    "configFile": "/workspace/plans/repo-16a/hw/test/e2e/playwright.config.ts",
+    "rootDir": "/workspace/plans/repo-16a/hw/test/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/workspace/plans/repo-16a/hw/test/e2e/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/workspace/plans/repo-16a/hw/test/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/.*\\.spec\\.ts$/"
+        ],
+        "timeout": 300000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/workspace/plans/repo-16a/hw/test/e2e/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "/workspace/plans/repo-16a/hw/test/e2e",
+        "snapshotDir": "/workspace/plans/repo-16a/hw/test/e2e",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 300000,
+        "use": {
+          "baseURL": "http://127.0.0.1:3430",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "video": {
+            "mode": "on",
+            "size": {
+              "width": 960,
+              "height": 540
+            }
+          },
+          "browserName": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "../evidence/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "min.spec.ts",
+      "file": "min.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-R1-1 rbc 11 · plt 1 · wbc = 1 · r11_w1_p1.jpg → OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "recorded_ms",
+                  "description": "5730"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5829,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "buffer": "Zml4dHVyZXMg4oaSIC93b3Jrc3BhY2UvcGxhbnMvcmVwby0xNmEvaHcvdGVzdC9lMmUvZml4dHVyZXMtb3V0ICg0NzAgZmlsZXMpCg=="
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:56:13.855Z",
+                  "annotations": [
+                    {
+                      "type": "recorded_ms",
+                      "description": "5730"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R1-1-rbc-11-·-plt-1-·-wbc-1-·-r11-w1-p1-jpg-→-OK-chromium/videos/page@2111e3054f06df1923e6a906542f040f.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R1-1-rbc-11-·-plt-1-·-wbc-1-·-r11-w1-p1-jpg-→-OK-chromium/videos/page@3161b55a81daebe44d246451e5f3bc07.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a408e55895bdbbf2a8b6-823a408d466cc71d3c17",
+          "file": "min.spec.ts",
+          "line": 87,
+          "column": 7
+        },
+        {
+          "title": "TC-R1-2 wbc = 2 · r11_w2_p1.jpg → WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "recorded_ms",
+                  "description": "5419"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5482,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:56:21.386Z",
+                  "annotations": [
+                    {
+                      "type": "recorded_ms",
+                      "description": "5419"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R1-2-wbc-2-·-r11-w2-p1-jpg-→-WARN-chromium/videos/page@655a97952f545bef6b0daeb04ac50d9b.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R1-2-wbc-2-·-r11-w2-p1-jpg-→-WARN-chromium/videos/page@71479b13193643553931998031aa5934.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a408e55895bdbbf2a8b6-03458217b02cea868321",
+          "file": "min.spec.ts",
+          "line": 87,
+          "column": 7
+        },
+        {
+          "title": "TC-R1-3 wbc = 3 · r11_w3_p1.jpg → ALERT",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "recorded_ms",
+                  "description": "5348"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5411,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:56:26.879Z",
+                  "annotations": [
+                    {
+                      "type": "recorded_ms",
+                      "description": "5348"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R1-3-wbc-3-·-r11-w3-p1-jpg-→-ALERT-chromium/videos/page@f1dc68144af5f4d6c13cd3bbf327edac.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R1-3-wbc-3-·-r11-w3-p1-jpg-→-ALERT-chromium/videos/page@6bbddedd94803260fb0cf985284ad959.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a408e55895bdbbf2a8b6-337a39c057d0a23b9125",
+          "file": "min.spec.ts",
+          "line": 87,
+          "column": 7
+        },
+        {
+          "title": "TC-R1-4 wbc = 4 · r11_w4_p1.jpg → ALERT",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "recorded_ms",
+                  "description": "5421"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5467,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:56:32.302Z",
+                  "annotations": [
+                    {
+                      "type": "recorded_ms",
+                      "description": "5421"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R1-4-wbc-4-·-r11-w4-p1-jpg-→-ALERT-chromium/videos/page@0cd83927e8da01b9e800e289d8977bca.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R1-4-wbc-4-·-r11-w4-p1-jpg-→-ALERT-chromium/videos/page@11c3ed235c51d009b164777845cdb28d.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a408e55895bdbbf2a8b6-3b81cf1ed2843312aaff",
+          "file": "min.spec.ts",
+          "line": 87,
+          "column": 7
+        },
+        {
+          "title": "TC-R2-1 rbc 11 · wbc 1 · plt = 3 · r11_w1_p3.jpg → OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "recorded_ms",
+                  "description": "5408"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5457,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:56:37.780Z",
+                  "annotations": [
+                    {
+                      "type": "recorded_ms",
+                      "description": "5408"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R2-1-rbc-11-·-wbc-1-·-plt-3-·-r11-w1-p3-jpg-→-OK-chromium/videos/page@ff06d38bc338e1635fe14812bb946a2a.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R2-1-rbc-11-·-wbc-1-·-plt-3-·-r11-w1-p3-jpg-→-OK-chromium/videos/page@ca609a9566d07fa9ab20c9ad7ba2ec8e.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a408e55895bdbbf2a8b6-be45a10aaff804c24b3a",
+          "file": "min.spec.ts",
+          "line": 87,
+          "column": 7
+        },
+        {
+          "title": "TC-R2-2 plt = 4 · r11_w1_p4.jpg → WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "recorded_ms",
+                  "description": "5517"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5579,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:56:43.248Z",
+                  "annotations": [
+                    {
+                      "type": "recorded_ms",
+                      "description": "5517"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R2-2-plt-4-·-r11-w1-p4-jpg-→-WARN-chromium/videos/page@c18f555df18692b1b976ddb26d2b5aff.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R2-2-plt-4-·-r11-w1-p4-jpg-→-WARN-chromium/videos/page@811f8b743e7992022fb5de971c76321b.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a408e55895bdbbf2a8b6-e69a9d2a6073f41e6297",
+          "file": "min.spec.ts",
+          "line": 87,
+          "column": 7
+        },
+        {
+          "title": "TC-R2-3 plt = 5 · r11_w1_p5.jpg → WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "recorded_ms",
+                  "description": "5458"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5516,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:56:48.838Z",
+                  "annotations": [
+                    {
+                      "type": "recorded_ms",
+                      "description": "5458"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R2-3-plt-5-·-r11-w1-p5-jpg-→-WARN-chromium/videos/page@fd76a10fade9657ac62126b55df7147e.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R2-3-plt-5-·-r11-w1-p5-jpg-→-WARN-chromium/videos/page@900b8dcabfa7aca57d4ed842e5804a0c.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a408e55895bdbbf2a8b6-aa61ae9775f98258c3dc",
+          "file": "min.spec.ts",
+          "line": 87,
+          "column": 7
+        },
+        {
+          "title": "TC-R3-1 wbc 1 · plt 1 · rbc = 4 · r4_w1_p1.jpg → ALERT",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "recorded_ms",
+                  "description": "5480"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5528,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:56:54.365Z",
+                  "annotations": [
+                    {
+                      "type": "recorded_ms",
+                      "description": "5480"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-1-wbc-1-·-plt-1-·-rbc-4-·-r4-w1-p1-jpg-→-ALERT-chromium/videos/page@1898c17fcfb6b7832e7b1c47b9a606c6.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-1-wbc-1-·-plt-1-·-rbc-4-·-r4-w1-p1-jpg-→-ALERT-chromium/videos/page@ccbf181533525a219c356480409f1ad0.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a408e55895bdbbf2a8b6-9c108490af0b4d5999c3",
+          "file": "min.spec.ts",
+          "line": 87,
+          "column": 7
+        },
+        {
+          "title": "TC-R3-2 rbc = 5 · r5_w1_p1.jpg → WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "recorded_ms",
+                  "description": "5366"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5417,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:56:59.907Z",
+                  "annotations": [
+                    {
+                      "type": "recorded_ms",
+                      "description": "5366"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-2-rbc-5-·-r5-w1-p1-jpg-→-WARN-chromium/videos/page@3168e8c0d2254887e81fe27ca732e555.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-2-rbc-5-·-r5-w1-p1-jpg-→-WARN-chromium/videos/page@bfc585f7b1f74508e12343255a8f7909.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a408e55895bdbbf2a8b6-61d636efaa10261dda52",
+          "file": "min.spec.ts",
+          "line": 87,
+          "column": 7
+        },
+        {
+          "title": "TC-R3-3 rbc = 6 · r6_w1_p1.jpg → WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "recorded_ms",
+                  "description": "5387"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5445,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:57:05.338Z",
+                  "annotations": [
+                    {
+                      "type": "recorded_ms",
+                      "description": "5387"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-3-rbc-6-·-r6-w1-p1-jpg-→-WARN-chromium/videos/page@532f176527792bd921dd1a315b97ccbf.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-3-rbc-6-·-r6-w1-p1-jpg-→-WARN-chromium/videos/page@9cc367cd1f2536b30bb78d22f0b43a2a.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a408e55895bdbbf2a8b6-74cc979efefdc292e032",
+          "file": "min.spec.ts",
+          "line": 87,
+          "column": 7
+        },
+        {
+          "title": "TC-R3-4 rbc = 7 · r7_w1_p1.jpg → WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "recorded_ms",
+                  "description": "5373"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5430,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:57:10.796Z",
+                  "annotations": [
+                    {
+                      "type": "recorded_ms",
+                      "description": "5373"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-4-rbc-7-·-r7-w1-p1-jpg-→-WARN-chromium/videos/page@4911651473f3c9287ade1644cf086051.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-4-rbc-7-·-r7-w1-p1-jpg-→-WARN-chromium/videos/page@a6c745dee383578b387bd37e19008f73.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a408e55895bdbbf2a8b6-569cdc8ca335a7b2d14e",
+          "file": "min.spec.ts",
+          "line": 87,
+          "column": 7
+        },
+        {
+          "title": "TC-R3-5 rbc = 8 · r8_w1_p1.jpg → OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "recorded_ms",
+                  "description": "5460"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5513,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:57:16.239Z",
+                  "annotations": [
+                    {
+                      "type": "recorded_ms",
+                      "description": "5460"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-5-rbc-8-·-r8-w1-p1-jpg-→-OK-chromium/videos/page@bd15311f31b7e9ae95b68ac11bba44df.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-5-rbc-8-·-r8-w1-p1-jpg-→-OK-chromium/videos/page@12b6b9dc8aa3e26f9899d655d9b933fc.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a408e55895bdbbf2a8b6-7d1cfb9d1a25f40036b3",
+          "file": "min.spec.ts",
+          "line": 87,
+          "column": 7
+        },
+        {
+          "title": "TC-R3-6 rbc = 9 · r9_w1_p1.jpg → OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "recorded_ms",
+                  "description": "5404"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5451,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:57:21.764Z",
+                  "annotations": [
+                    {
+                      "type": "recorded_ms",
+                      "description": "5404"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-6-rbc-9-·-r9-w1-p1-jpg-→-OK-chromium/videos/page@fab35081477bd5325b366a6411462328.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-6-rbc-9-·-r9-w1-p1-jpg-→-OK-chromium/videos/page@76e44d1715a4a3b99f52fa2477b4d6ad.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a408e55895bdbbf2a8b6-b98895a1989cabc91472",
+          "file": "min.spec.ts",
+          "line": 87,
+          "column": 7
+        },
+        {
+          "title": "TC-R4-1 T = 0 · r0_w0_p0.jpg → INVALID",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "recorded_ms",
+                  "description": "5388"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5435,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:57:27.229Z",
+                  "annotations": [
+                    {
+                      "type": "recorded_ms",
+                      "description": "5388"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-1-T-0-·-r0-w0-p0-jpg-→-INVALID-chromium/videos/page@be373bd9bcc8e244dfd3ebd05cc6e8c6.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-1-T-0-·-r0-w0-p0-jpg-→-INVALID-chromium/videos/page@5c7fd9a280a76f6ca4047793064b4d3b.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a408e55895bdbbf2a8b6-8d74fc2908526c014898",
+          "file": "min.spec.ts",
+          "line": 87,
+          "column": 7
+        },
+        {
+          "title": "TC-R4-2 T = 1 → ALERT (R3) · r0_w1_p0.jpg → ALERT",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "recorded_ms",
+                  "description": "5426"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5472,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:57:32.681Z",
+                  "annotations": [
+                    {
+                      "type": "recorded_ms",
+                      "description": "5426"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-2-T-1-→-ALERT-R3-·-r0-w1-p0-jpg-→-ALERT-chromium/videos/page@5e3f1cd1a6c6d2a6203fa0403c4f9392.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-2-T-1-→-ALERT-R3-·-r0-w1-p0-jpg-→-ALERT-chromium/videos/page@1ab3cc30ab8e68fa8f005258a938bbcc.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a408e55895bdbbf2a8b6-73f65bfdf641384a76ce",
+          "file": "min.spec.ts",
+          "line": 87,
+          "column": 7
+        },
+        {
+          "title": "TC-R4-3 T = 39 · r37_w1_p1.jpg → OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "recorded_ms",
+                  "description": "5367"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5413,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:57:38.170Z",
+                  "annotations": [
+                    {
+                      "type": "recorded_ms",
+                      "description": "5367"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-3-T-39-·-r37-w1-p1-jpg-→-OK-chromium/videos/page@c5b3a3f74f9626d263e5708e260ad25f.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-3-T-39-·-r37-w1-p1-jpg-→-OK-chromium/videos/page@f3471f5d277a0c90e453f7e84ee4e51d.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a408e55895bdbbf2a8b6-16cd2dc97be9cbfacdfb",
+          "file": "min.spec.ts",
+          "line": 87,
+          "column": 7
+        },
+        {
+          "title": "TC-R4-4 T = 40 · r38_w1_p1.jpg → OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "recorded_ms",
+                  "description": "5410"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5455,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:57:43.596Z",
+                  "annotations": [
+                    {
+                      "type": "recorded_ms",
+                      "description": "5410"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-4-T-40-·-r38-w1-p1-jpg-→-OK-chromium/videos/page@76e14eddb4c5463b8a5d4f37651e44f8.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-4-T-40-·-r38-w1-p1-jpg-→-OK-chromium/videos/page@c5e897cc3a6aaf649cd56fa6d167fa32.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a408e55895bdbbf2a8b6-eba709bf5ea99cccd784",
+          "file": "min.spec.ts",
+          "line": 87,
+          "column": 7
+        },
+        {
+          "title": "TC-R4-5 T = 41 · r39_w1_p1.jpg → INVALID",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "recorded_ms",
+                  "description": "5410"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5453,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:57:49.065Z",
+                  "annotations": [
+                    {
+                      "type": "recorded_ms",
+                      "description": "5410"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-5-T-41-·-r39-w1-p1-jpg-→-INVALID-chromium/videos/page@ed1905990ef0879bf1ba0da88911b53e.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-5-T-41-·-r39-w1-p1-jpg-→-INVALID-chromium/videos/page@25837cf137e3606d1990b1f403f03e2a.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a408e55895bdbbf2a8b6-8bd9f8984c90e26a392d",
+          "file": "min.spec.ts",
+          "line": 87,
+          "column": 7
+        },
+        {
+          "title": "TC-R4-6 T = 2 (above T = 1) → ALERT (R3) · r0_w1_p1.jpg → ALERT",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "recorded_ms",
+                  "description": "5415"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5481,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:57:54.533Z",
+                  "annotations": [
+                    {
+                      "type": "recorded_ms",
+                      "description": "5415"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-6-T-2-above-T-1-→-ALERT-R3-·-r0-w1-p1-jpg-→-ALERT-chromium/videos/page@8e4b75d2c42495cd067e5953dfd9dc43.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-6-T-2-above-T-1-→-ALERT-R3-·-r0-w1-p1-jpg-→-ALERT-chromium/videos/page@4afe04df5bb3b184a0317b7c2286601d.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a408e55895bdbbf2a8b6-25c254e8be5f21c4d4d5",
+          "file": "min.spec.ts",
+          "line": 87,
+          "column": 7
+        },
+        {
+          "title": "TC-PRI-1 T 42 + wbc 3 → INVALID (G7) · r39_w3_p0.jpg → INVALID",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "recorded_ms",
+                  "description": "5454"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5501,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:58:00.031Z",
+                  "annotations": [
+                    {
+                      "type": "recorded_ms",
+                      "description": "5454"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-PRI-1-T-42-wbc-3-→--1cfad-7-·-r39-w3-p0-jpg-→-INVALID-chromium/videos/page@fca6508a9424ac7a3330106f92b5adf9.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-PRI-1-T-42-wbc-3-→--1cfad-7-·-r39-w3-p0-jpg-→-INVALID-chromium/videos/page@775d7d48a04d56f59d80f0df8030b07f.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a408e55895bdbbf2a8b6-6369c788ecd3702192e7",
+          "file": "min.spec.ts",
+          "line": 87,
+          "column": 7
+        },
+        {
+          "title": "TC-MOCK-1 name not in the mock format → OK (default r12_w1_p1) · slide.jpg → OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "recorded_ms",
+                  "description": "5374"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5437,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:58:05.546Z",
+                  "annotations": [
+                    {
+                      "type": "recorded_ms",
+                      "description": "5374"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-MOCK-1-name-not-in--8ff4d--r12-w1-p1-·-slide-jpg-→-OK-chromium/videos/page@36793de78ee862dd479fefd357708b13.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-MOCK-1-name-not-in--8ff4d--r12-w1-p1-·-slide-jpg-→-OK-chromium/videos/page@af049a7d77075d49dca297f51275abef.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a408e55895bdbbf2a8b6-c6f9208289e436ce9ec6",
+          "file": "min.spec.ts",
+          "line": 87,
+          "column": 7
+        }
+      ]
+    },
+    {
+      "title": "rules.spec.ts",
+      "file": "rules.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-SYS-1 health 200 {\"status\":\"ok\"} · build-stamp on every page (tag · mock · commit · UTC)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8733,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:58:11.038Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-SYS-1-health-200--9b37e--tag-·-mock-·-commit-·-UTC--chromium/videos/page@1cf954857614b804b58c729656ee3b96.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-SYS-1-health-200--9b37e--tag-·-mock-·-commit-·-UTC--chromium/videos/page@d27516d4322b50ce5c3b53abe3d95b6d.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-SYS-1-health-200--9b37e--tag-·-mock-·-commit-·-UTC--chromium/videos/page@0a1f22e63b4aa6cf27ea4330b7dbe14c.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-SYS-1-health-200--9b37e--tag-·-mock-·-commit-·-UTC--chromium/videos/page@aab5b1523469a44a49bfd3ce3f3cb243.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-08f98713faf24df0cded",
+          "file": "rules.spec.ts",
+          "line": 299,
+          "column": 5
+        },
+        {
+          "title": "TC-AUTH-1 4 accounts log in · wrong password → login-error, no session",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 12256,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:58:19.797Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-AUTH-1-4-accounts-59bf0-rd-→-login-error-no-session-chromium/videos/page@4bc4ea8f23ac62161a810a58664db423.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-AUTH-1-4-accounts-59bf0-rd-→-login-error-no-session-chromium/videos/page@8a3ce45a2d4109b7f1ec356a962d7825.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-AUTH-1-4-accounts-59bf0-rd-→-login-error-no-session-chromium/videos/page@5e3a9f7c42b0487faa7aeff80073c528.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-AUTH-1-4-accounts-59bf0-rd-→-login-error-no-session-chromium/videos/page@6bb284b556e3e23db962a5d0127da2f7.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-AUTH-1-4-accounts-59bf0-rd-→-login-error-no-session-chromium/videos/page@2cec8b4902e0f9e6cb9d402153351cec.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-4cbf40bb82cf3af28ff8",
+          "file": "rules.spec.ts",
+          "line": 338,
+          "column": 5
+        },
+        {
+          "title": "TC-UI-1 300 result-rows on one page, newest batch on top · report-date = today Asia/Bangkok",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 600000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 16144,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:58:32.065Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-UI-1-300-result-r-53e58-ort-date-today-Asia-Bangkok-chromium/videos/page@a14411241763cc79e32474bf4a4ae799.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-8a2c0d26f79c4268f4f8",
+          "file": "rules.spec.ts",
+          "line": 364,
+          "column": 5
+        },
+        {
+          "title": "TC-G1-1 normal batch of 30 accepted · 30 rows final within 60 s",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "note",
+                  "description": "30 rows final after 2.0 s"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4483,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:58:48.223Z",
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "30 rows final after 2.0 s"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G1-1-normal-batch-22855-·-30-rows-final-within-60-s-chromium/videos/page@dfb44c380cf5b32587cdb79302dd76da.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-0d47dbcc7eb7a80d96ee",
+          "file": "rules.spec.ts",
+          "line": 394,
+          "column": 5
+        },
+        {
+          "title": "TC-G1-2 batch of 31 and batch of 0 rejected · submit-error · no rows",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "note",
+                  "description": "31 → HTTP 400 · 0 → HTTP 400"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3292,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:58:52.721Z",
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "31 → HTTP 400 · 0 → HTTP 400"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G1-2-batch-of-31--58fd3-ed-·-submit-error-·-no-rows-chromium/videos/page@5768995a5c1638d50c89d433ee6b0289.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-b3bfb63c292c8b7d0cc3",
+          "file": "rules.spec.ts",
+          "line": 412,
+          "column": 5
+        },
+        {
+          "title": "TC-G2-1 image of exactly 5 MB (5,242,880 bytes) accepted → OK",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3571,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:58:56.029Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G2-1-image-of-exa-08e11-242-880-bytes-accepted-→-OK-chromium/videos/page@90abd43fcb020e2af4ce9c2caf842611.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-affaec5a238fd745e91e",
+          "file": "rules.spec.ts",
+          "line": 428,
+          "column": 5
+        },
+        {
+          "title": "TC-G2-2 one image 1 byte over 5 MB / one text file → whole batch rejected · no rows",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4121,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:58:59.611Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G2-2-one-image-1--ae0c6-le-batch-rejected-·-no-rows-chromium/videos/page@07c3e86f9624dccfd46055043a722fa4.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-f220e1a87524ecc47eca",
+          "file": "rules.spec.ts",
+          "line": 441,
+          "column": 5
+        },
+        {
+          "title": "TC-G3-1 urgent batch of 5 accepted · every row data-urgent=\"true\"",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3194,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:59:03.744Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G3-1-urgent-batch-d7ed3-every-row-data-urgent-true--chromium/videos/page@e94da24244c456c59c157787b6063d63.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-b054cd27d7c2c94c837f",
+          "file": "rules.spec.ts",
+          "line": 457,
+          "column": 5
+        },
+        {
+          "title": "TC-G3-2 urgent batch of 6 rejected · submit-error · no rows",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4153,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:59:06.952Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G3-2-urgent-batch-15d35-ed-·-submit-error-·-no-rows-chromium/videos/page@dfdd5c7ee580973c1d6b909368a8647c.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-a41fa2c46b7ce94dfa91",
+          "file": "rules.spec.ts",
+          "line": 472,
+          "column": 5
+        },
+        {
+          "title": "TC-G4-1 urgent 4 : normal 1 by data-seq (paused → normal 10 → urgent 5 → urgent 5 → resume)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "note",
+                  "description": "pick order: UUUUNUUUUNUUNNNNNNNN"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5782,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:59:11.116Z",
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "pick order: UUUUNUUUUNUUNNNNNNNN"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G4-1-urgent-4-nor-77479-gent-5-→-urgent-5-→-resume--chromium/videos/page@72f7c6c7dc3325f259a8d9dc9f2d24fc.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-a1a18077b1e8084fbe48",
+          "file": "rules.spec.ts",
+          "line": 492,
+          "column": 5
+        },
+        {
+          "title": "TC-G4-2 no normal waiting → urgent picked back to back (data-seq 1–10 all urgent)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4938,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:59:16.909Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G4-2-no-normal-wa-0dd43-k-data-seq-1–10-all-urgent--chromium/videos/page@c43a1f6ce06586a360a196137fc80d99.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-f4d2380504ceb11aa4bc",
+          "file": "rules.spec.ts",
+          "line": 523,
+          "column": 5
+        },
+        {
+          "title": "TC-G5-1 fail2 → OK after 3 attempts · ok → 1 attempt",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7154,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:59:21.858Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G5-1-fail2-→-OK-after-3-attempts-·-ok-→-1-attempt-chromium/videos/page@67dc4466acf0be70178670ab201f1eba.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-b9cac35dbe17c898e7b2",
+          "file": "rules.spec.ts",
+          "line": 545,
+          "column": 5
+        },
+        {
+          "title": "TC-G5-2 poison → ERROR after 3 attempts · rest of the batch done · resubmit = new item",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5928,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:59:29.023Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G5-2-poison-→-ERR-0e739-ch-done-·-resubmit-new-item-chromium/videos/page@55516552bad95e7393c7022a7ca95404.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-53dc78bedc621b5d9a42",
+          "file": "rules.spec.ts",
+          "line": 571,
+          "column": 5
+        },
+        {
+          "title": "TC-G6-1 P + n = 199 and 200 accepted · 201 → 429 Retry-After 60 · telemetry-pending 200",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8391,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:59:34.962Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G6-1-P-n-199-and--bc9b5--60-·-telemetry-pending-200-chromium/videos/page@a782dc43c220a57e8515141a64c8cefb.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G6-1-P-n-199-and--bc9b5--60-·-telemetry-pending-200-chromium/videos/page@b73dad8ba05c8618f52461a248ed3cdc.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-fd5918239ec692e1ad66",
+          "file": "rules.spec.ts",
+          "line": 598,
+          "column": 5
+        },
+        {
+          "title": "TC-G6-2 queue full (pending 200) → urgent 5 still accepted · normal 9 → 429 Retry-After 120",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "note",
+                  "description": "normal 9 at P = 200 → HTTP 429 Retry-After 120"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5196,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:59:43.370Z",
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "normal 9 at P = 200 → HTTP 429 Retry-After 120"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G6-2-queue-full-p-e1d2a-mal-9-→-429-Retry-After-120-chromium/videos/page@09d1fed651f5c91a3fcdabbfe60bebb3.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-00a0f7e8c1e93a7e14dd",
+          "file": "rules.spec.ts",
+          "line": 629,
+          "column": 5
+        },
+        {
+          "title": "TC-G8-1 override reason 9 → override-error · 10 · 11 → OK · data-original-status WARN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8414,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:59:48.584Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G8-1-override-rea-e3a2e-·-data-original-status-WARN-chromium/videos/page@c12515ac92082b79d333a0a29eb9ad49.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-ba8ca13b4565c5cb23e3",
+          "file": "rules.spec.ts",
+          "line": 660,
+          "column": 5
+        },
+        {
+          "title": "TC-G8-2 staff1 cannot override: no override-open · POST /api/override → 403",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4434,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T13:59:57.017Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G8-2-staff1-canno-a8d5a-n-·-POST-api-override-→-403-chromium/videos/page@425f4dc0ea44fe84432a0f1a21f0986c.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-2d8636c79264a077dc31",
+          "file": "rules.spec.ts",
+          "line": 689,
+          "column": 5
+        },
+        {
+          "title": "TC-G9-1 ok_rate: INVALID / ERROR not counted · NA · follows override (U1 70.0 → 80.0 · U2 NA none)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9304,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T14:00:01.462Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G9-1-ok-rate-INVA-87793-1-70-0-→-80-0-·-U2-NA-none--chromium/videos/page@635e91e00fec769ace3fe713105fa441.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-8a1ce079ee972359601e",
+          "file": "rules.spec.ts",
+          "line": 740,
+          "column": 5
+        },
+        {
+          "title": "TC-G9-2 half up at the midpoint: 277 OK + 123 WARN = 69.25 % → 69.3 · red",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 600000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 17402,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T14:00:10.778Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G9-2-half-up-at-t-00ec4-123-WARN-69-25-→-69-3-·-red-chromium/videos/page@de31200f81a3577df23ffcea36584424.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-bacee6f2835530e3c749",
+          "file": "rules.spec.ts",
+          "line": 761,
+          "column": 5
+        },
+        {
+          "title": "TC-G10-1 0.1 below the threshold: 51 OK + 22 WARN → 69.9 · red",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7041,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T14:00:28.191Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G10-1-0-1-below-t-7b10e--51-OK-22-WARN-→-69-9-·-red-chromium/videos/page@c367b0efd82320c1fb6899eea353406e.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-e164f17bc1cc01e141ba",
+          "file": "rules.spec.ts",
+          "line": 778,
+          "column": 7
+        },
+        {
+          "title": "TC-G10-2 at the threshold: 7 OK + 3 WARN → 70.0 · none",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5495,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T14:00:35.244Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G10-2-at-the-threshold-7-OK-3-WARN-→-70-0-·-none-chromium/videos/page@914c0a7f142b4fbce9c1b3f4a4f9d853.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-cfc2c72195c135b1ae9e",
+          "file": "rules.spec.ts",
+          "line": 778,
+          "column": 7
+        },
+        {
+          "title": "TC-G10-3 0.1 above the threshold: 47 OK + 20 WARN → 70.1 · none",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6844,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T14:00:40.752Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G10-3-0-1-above-t-88b17-47-OK-20-WARN-→-70-1-·-none-chromium/videos/page@05e204332c74288eb383572cd869702b.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-1e4fff0d34b7b933019c",
+          "file": "rules.spec.ts",
+          "line": 778,
+          "column": 7
+        },
+        {
+          "title": "TC-G11-1 CSV header date,unit,total,ok,warn,alert,invalid,error,ok_rate · every cell = report-row",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "note",
+                  "description": "CSV: date,unit,total,ok,warn,alert,invalid,error,ok_rate / 2026-12-15,U1,13,7,3,0,2,1,70.0 / 2026-12-15,U2,2,0,0,0,1,1,NA"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7534,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T14:00:47.608Z",
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "CSV: date,unit,total,ok,warn,alert,invalid,error,ok_rate / 2026-12-15,U1,13,7,3,0,2,1,70.0 / 2026-12-15,U2,2,0,0,0,1,1,NA"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G11-1-CSV-header--dc40a-ate-·-every-cell-report-row-chromium/videos/page@a352357a653506378224f69c4d43f46f.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-79a59d04fb8ef852d8f2",
+          "file": "rules.spec.ts",
+          "line": 791,
+          "column": 5
+        },
+        {
+          "title": "TC-G12-1 roles: staff2 no U1 · staff1 no /telemetry · admin1 no submit / override / report · reviewer1 both units",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 11421,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T14:00:55.154Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G12-1-roles-staff-20581-port-·-reviewer1-both-units-chromium/videos/page@951bf1a241d54a272608a2ea1e06fbf7.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G12-1-roles-staff-20581-port-·-reviewer1-both-units-chromium/videos/page@79050af641667f7822fded86e86689de.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G12-1-roles-staff-20581-port-·-reviewer1-both-units-chromium/videos/page@a06e8b9ec727e08f018c9341a755c0c7.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G12-1-roles-staff-20581-port-·-reviewer1-both-units-chromium/videos/page@e45fda571224482d7d98b6a2399ce611.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-fd46dcd8863fa032549d",
+          "file": "rules.spec.ts",
+          "line": 818,
+          "column": 5
+        },
+        {
+          "title": "TC-LB-1 30 items → 2 upstream-rows data-count > 0 · nginx_access.log has 2 upstreams, last field = STUDENT_TAG",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [
+                {
+                  "type": "note",
+                  "description": "telemetry: 172.18.0.3:8201=15/up 172.18.0.4:8101=15/up"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7986,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T14:01:06.589Z",
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "telemetry: 172.18.0.3:8201=15/up 172.18.0.4:8101=15/up"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-LB-1-30-items-→-2-05cd2-eams-last-field-STUDENT-TAG-chromium/videos/page@e994cd8c0f8c6a490ee32a25a30ebcbc.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-LB-1-30-items-→-2-05cd2-eams-last-field-STUDENT-TAG-chromium/videos/page@3ca8e04443618de7f44f442978845f61.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-4d1916bddf81fd72da75",
+          "file": "rules.spec.ts",
+          "line": 877,
+          "column": 5
+        },
+        {
+          "title": "TC-FO-1 stop mock-ai-1 → 20 + 1 items final, no ERROR · /telemetry mock-ai-1 down · mock-ai-0 up",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 600000,
+              "annotations": [
+                {
+                  "type": "note",
+                  "description": "21st item sent 31.0 s after the stop"
+                },
+                {
+                  "type": "note",
+                  "description": "telemetry: 172.18.0.3:8201=0/down 172.18.0.4:8101=21/up"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 43468,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T14:01:14.586Z",
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "21st item sent 31.0 s after the stop"
+                    },
+                    {
+                      "type": "note",
+                      "description": "telemetry: 172.18.0.3:8201=0/down 172.18.0.4:8101=21/up"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-FO-1-stop-mock-ai-da72d-ck-ai-1-down-·-mock-ai-0-up-chromium/videos/page@2e35e9c66d18fccbad17c95f4b4511b1.webm"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-FO-1-stop-mock-ai-da72d-ck-ai-1-down-·-mock-ai-0-up-chromium/videos/page@94c0e7669ae536e044fc3b304f483680.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-00078afe13c5d04f503d",
+          "file": "rules.spec.ts",
+          "line": 905,
+          "column": 5
+        },
+        {
+          "title": "TC-BUG-1 BUG_MODE=1 → same runner over 4.1–4.2 (not BUG-1, GPU-1) → ≥ 3 rules of R1–R4 · G3–G6 fail",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 10800000,
+              "annotations": [
+                {
+                  "type": "note",
+                  "description": "runner (BUG_MODE=1) took 5.7 min, exit 1"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 360103,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "[TC-BUG-1]\nBUG_MODE=1 · 47 Test Cases · 44 passed · 3 failed\nrules failing (R1–R4 · G3–G6): G3 G4 G6 (3)\nTC-G3-2 failed: Error: urgent 6 accepted (HTTP 200)\nTC-G4-1 failed: Error: U/N by data-seq\nTC-G6-1 failed: Error: P + n = 201 accepted (HTTP 200)\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T14:01:58.075Z",
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "runner (BUG_MODE=1) took 5.7 min, exit 1"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "bug-mode-summary.txt",
+                      "contentType": "text/plain",
+                      "body": "QlVHX01PREU9MSDCtyA0NyBUZXN0IENhc2VzIMK3IDQ0IHBhc3NlZCDCtyAzIGZhaWxlZApydWxlcyBmYWlsaW5nIChSMeKAk1I0IMK3IEcz4oCTRzYpOiBHMyBHNCBHNiAoMykKVEMtRzMtMiBmYWlsZWQ6IEVycm9yOiB1cmdlbnQgNiBhY2NlcHRlZCAoSFRUUCAyMDApClRDLUc0LTEgZmFpbGVkOiBFcnJvcjogVS9OIGJ5IGRhdGEtc2VxClRDLUc2LTEgZmFpbGVkOiBFcnJvcjogUCArIG4gPSAyMDEgYWNjZXB0ZWQgKEhUVFAgMjAwKQ=="
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-BUG-1-BUG-MODE-1--3fd45-rules-of-R1–R4-·-G3–G6-fail-chromium/videos/page@4c36ac79afd0ac62af219c3ea966989a.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5947b461d8505a22fe31-00feaefff9fb8076b433",
+          "file": "rules.spec.ts",
+          "line": 974,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-15T13:56:12.887Z",
+    "duration": 705560.765,
+    "expected": 48,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

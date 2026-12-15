@@ -1,0 +1,5 @@
+- [yolo2 17:03:43] B06 started: reading docs/helpers
+- [yolo2 17:08:02] B06 writing tests/e2e/rules.spec.ts (imports ../conformance/helpers; setup via API, recorded contexts only for check phase)
+- [yolo2 17:11:33] B06 spec+config written (27 tests list, tsc ok); starting docker compose of id16a/app to run them
+- [yolo2 17:16:31] B06: 26/26 rules TCs pass on mock stack (BUG_MODE=0); running TC-BUG-1
+- [yolo1 19:31:04] B06 (yolo1) verified: rules.spec.ts has all 27 TCs of 4.2 except GPU-1, FO-1/BUG-1 per PLAN-REVIEW #3/#5; last run passed; compose project now also from COMPOSE_PROJECT_NAME. Done.

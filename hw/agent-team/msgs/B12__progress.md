@@ -1,0 +1,6 @@
+- [yolo2 20:14:49] B12 started: unit suites first, then locked compose runs
+- [yolo2 20:21:33] B12 stepA: health 13 s, conformance 18 passed 1 skipped (V18 = p06 only), V17 G3 G4 G6; dashboard 7/7; build --no-cache 49 s. Starting stepB1 e2e
+- [yolo2 20:27:53] B12 stepB1: e2e 47/47 passed (21 min + 26 rules, BUG-1 excluded) 347 s. Starting stepB2 TC-BUG-1
+- [yolo2 20:38:02] B12 stepB2: TC-BUG-1 passed (BUG_MODE=1: 47 TCs, 44 pass, 3 fail = G3 G4 G6). Starting stepC pytest
+- [yolo2 20:48:10] note: id16b team also uses /tmp/b12/ (locked.sh, conf.log, e2e.log); id16a B12 files are step*.sh/step*.log/common.sh/e2e-B*.json, copies in /tmp/b12-16a
+- [yolo2 20:50:29] B12 done: TEST.md written; all green (vitest 296, pytest 271+5skip, conformance 09 18 pass+V18 skip, e2e 47/47 + TC-BUG-1 G3 G4 G6, dashboard 7/7, health 12-13 s); no fixes needed; id16a down -v, 0 containers/volumes left

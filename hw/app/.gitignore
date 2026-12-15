@@ -1,0 +1,60 @@
+# Secrets: brief "การหักคะแนน" = -10 for any key / token / password / .env / Playwright storage state in ANY branch.
+.env
+.env.*
+!.env.example
+.hwenv
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+secret/
+api_key
+api_key.map
+*storage*state*.json
+*storageState*.json
+vast-state*.json
+.auth/
+playwright/.auth/
+
+# Weights: they go to the Release hw-final (best.pt · baseline.pt), never into git.
+weights/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.safetensors
+*.ckpt
+
+# Hidden eval inputs: commit only results/quality/manifest.csv (T0 kit step 2), never the images.
+hidden_eval/
+hidden_eval_*.zip
+c1_items/
+datasets/
+
+# Generated test inputs and test runner output.
+fixtures-out/
+test-results/
+playwright-report/
+blob-report/
+.tmp/
+
+# Logs and box run state (results/serving logs live in hw/results, not in app/).
+logs/*
+!logs/.gitkeep
+*.log
+!ai/tests/fixtures/**
+raw_logs/
+hw-run-copy/
+bundle-*.tar.gz
+run/
+state/
+
+# Build output and caches.
+node_modules
+.next/
+*.tsbuildinfo
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/

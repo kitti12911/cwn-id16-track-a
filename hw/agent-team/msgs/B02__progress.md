@@ -1,0 +1,5 @@
+- [yolo1 17:02:08] B02 started: read problem §5/6/9, TEST-DATA, BUGS-SECRET (bugs are G3/G4/G6 only, adapter unaffected). p09.ts boundary missing TEST-DATA extras r6_w1_p4, r11_w3_p4.
+- [yolo1 17:05:32] B02 done: CHECK file written, vitest 282 green, pytest p09 129 green.
+- [yolo1 17:10:06] B02 round 1: p09 answer schema 0–999 enforced (mock count >999 -> r12_w1_p1; toAnswer/to_answer count >999 -> null); vitest 296 green, pytest 245 passed 5 skipped.
+- [yolo1 19:31:30] B02 run 2: owner decision (count >999 = not a mock name, both adapters); added ai p09.mock_counts mirror of web parseMockName + 999/1000 tests
+- [yolo1 19:33:32] B02 run 2 done: owner decision (count >999 = not a mock name) now in both adapters — ai/problems/p09.py mock_counts() mirrors web parseMockName; 999/1000 boundary tests web+python + node parity test; vitest 296 green, full pytest 253 passed 5 skipped; ADAPTER-09-CHECK.md updated.
