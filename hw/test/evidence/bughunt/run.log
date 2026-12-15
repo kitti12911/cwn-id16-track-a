@@ -1,20 +1,20 @@
 
 Running 47 tests using 1 worker
 
-  ✓   1 [chromium] › min.spec.ts:87:7 › TC-R1-1 rbc 11 · plt 1 · wbc = 1 · r11_w1_p1.jpg → OK (6.0s)
-  ✓   2 [chromium] › min.spec.ts:87:7 › TC-R1-2 wbc = 2 · r11_w2_p1.jpg → WARN (5.6s)
-  ✓   3 [chromium] › min.spec.ts:87:7 › TC-R1-3 wbc = 3 · r11_w3_p1.jpg → ALERT (5.6s)
-  ✓   4 [chromium] › min.spec.ts:87:7 › TC-R1-4 wbc = 4 · r11_w4_p1.jpg → ALERT (5.5s)
+  ✓   1 [chromium] › min.spec.ts:87:7 › TC-R1-1 rbc 11 · plt 1 · wbc = 1 · r11_w1_p1.jpg → OK (5.8s)
+  ✓   2 [chromium] › min.spec.ts:87:7 › TC-R1-2 wbc = 2 · r11_w2_p1.jpg → WARN (5.4s)
+  ✓   3 [chromium] › min.spec.ts:87:7 › TC-R1-3 wbc = 3 · r11_w3_p1.jpg → ALERT (5.4s)
+  ✓   4 [chromium] › min.spec.ts:87:7 › TC-R1-4 wbc = 4 · r11_w4_p1.jpg → ALERT (5.4s)
   ✓   5 [chromium] › min.spec.ts:87:7 › TC-R2-1 rbc 11 · wbc 1 · plt = 3 · r11_w1_p3.jpg → OK (5.5s)
-  ✓   6 [chromium] › min.spec.ts:87:7 › TC-R2-2 plt = 4 · r11_w1_p4.jpg → WARN (5.5s)
-  ✓   7 [chromium] › min.spec.ts:87:7 › TC-R2-3 plt = 5 · r11_w1_p5.jpg → WARN (5.4s)
-  ✓   8 [chromium] › min.spec.ts:87:7 › TC-R3-1 wbc 1 · plt 1 · rbc = 4 · r4_w1_p1.jpg → ALERT (5.4s)
-  ✓   9 [chromium] › min.spec.ts:87:7 › TC-R3-2 rbc = 5 · r5_w1_p1.jpg → WARN (5.4s)
+  ✓   6 [chromium] › min.spec.ts:87:7 › TC-R2-2 plt = 4 · r11_w1_p4.jpg → WARN (5.7s)
+  ✓   7 [chromium] › min.spec.ts:87:7 › TC-R2-3 plt = 5 · r11_w1_p5.jpg → WARN (5.6s)
+  ✓   8 [chromium] › min.spec.ts:87:7 › TC-R3-1 wbc 1 · plt 1 · rbc = 4 · r4_w1_p1.jpg → ALERT (5.5s)
+  ✓   9 [chromium] › min.spec.ts:87:7 › TC-R3-2 rbc = 5 · r5_w1_p1.jpg → WARN (5.6s)
   ✓  10 [chromium] › min.spec.ts:87:7 › TC-R3-3 rbc = 6 · r6_w1_p1.jpg → WARN (5.5s)
-  ✓  11 [chromium] › min.spec.ts:87:7 › TC-R3-4 rbc = 7 · r7_w1_p1.jpg → WARN (5.4s)
-  ✓  12 [chromium] › min.spec.ts:87:7 › TC-R3-5 rbc = 8 · r8_w1_p1.jpg → OK (5.4s)
+  ✓  11 [chromium] › min.spec.ts:87:7 › TC-R3-4 rbc = 7 · r7_w1_p1.jpg → WARN (5.6s)
+  ✓  12 [chromium] › min.spec.ts:87:7 › TC-R3-5 rbc = 8 · r8_w1_p1.jpg → OK (5.6s)
   ✓  13 [chromium] › min.spec.ts:87:7 › TC-R3-6 rbc = 9 · r9_w1_p1.jpg → OK (5.4s)
-  ✓  14 [chromium] › min.spec.ts:87:7 › TC-R4-1 T = 0 · r0_w0_p0.jpg → INVALID (5.4s)
+  ✓  14 [chromium] › min.spec.ts:87:7 › TC-R4-1 T = 0 · r0_w0_p0.jpg → INVALID (5.5s)
   ✓  15 [chromium] › min.spec.ts:87:7 › TC-R4-2 T = 1 → ALERT (R3) · r0_w1_p0.jpg → ALERT (5.4s)
   ✓  16 [chromium] › min.spec.ts:87:7 › TC-R4-3 T = 39 · r37_w1_p1.jpg → OK (5.4s)
   ✓  17 [chromium] › min.spec.ts:87:7 › TC-R4-4 T = 40 · r38_w1_p1.jpg → OK (5.4s)
@@ -22,31 +22,132 @@ Running 47 tests using 1 worker
   ✓  19 [chromium] › min.spec.ts:87:7 › TC-R4-6 T = 2 (above T = 1) → ALERT (R3) · r0_w1_p1.jpg → ALERT (5.4s)
   ✓  20 [chromium] › min.spec.ts:87:7 › TC-PRI-1 T 42 + wbc 3 → INVALID (G7) · r39_w3_p0.jpg → INVALID (5.4s)
   ✓  21 [chromium] › min.spec.ts:87:7 › TC-MOCK-1 name not in the mock format → OK (default r12_w1_p1) · slide.jpg → OK (5.4s)
-  ✓  22 [chromium] › rules.spec.ts:299:5 › TC-SYS-1 health 200 {"status":"ok"} · build-stamp on every page (tag · mock · commit · UTC) (8.6s)
-  ✓  23 [chromium] › rules.spec.ts:338:5 › TC-AUTH-1 4 accounts log in · wrong password → login-error, no session (12.0s)
+  ✓  22 [chromium] › rules.spec.ts:299:5 › TC-SYS-1 health 200 {"status":"ok"} · build-stamp on every page (tag · mock · commit · UTC) (8.8s)
+  ✓  23 [chromium] › rules.spec.ts:338:5 › TC-AUTH-1 4 accounts log in · wrong password → login-error, no session (12.2s)
   ✓  24 [chromium] › rules.spec.ts:364:5 › TC-UI-1 300 result-rows on one page, newest batch on top · report-date = today Asia/Bangkok (16.1s)
-  ✓  25 [chromium] › rules.spec.ts:394:5 › TC-G1-1 normal batch of 30 accepted · 30 rows final within 60 s (4.4s)
-  ✓  26 [chromium] › rules.spec.ts:412:5 › TC-G1-2 batch of 31 and batch of 0 rejected · submit-error · no rows (3.4s)
-  ✓  27 [chromium] › rules.spec.ts:428:5 › TC-G2-1 image of exactly 5 MB (5,242,880 bytes) accepted → OK (3.5s)
+  ✓  25 [chromium] › rules.spec.ts:394:5 › TC-G1-1 normal batch of 30 accepted · 30 rows final within 60 s (4.5s)
+  ✓  26 [chromium] › rules.spec.ts:412:5 › TC-G1-2 batch of 31 and batch of 0 rejected · submit-error · no rows (3.3s)
+  ✓  27 [chromium] › rules.spec.ts:428:5 › TC-G2-1 image of exactly 5 MB (5,242,880 bytes) accepted → OK (3.6s)
   ✓  28 [chromium] › rules.spec.ts:441:5 › TC-G2-2 one image 1 byte over 5 MB / one text file → whole batch rejected · no rows (4.1s)
-  ✓  29 [chromium] › rules.spec.ts:457:5 › TC-G3-1 urgent batch of 5 accepted · every row data-urgent="true" (3.1s)
-  ✓  30 [chromium] › rules.spec.ts:472:5 › TC-G3-2 urgent batch of 6 rejected · submit-error · no rows (4.1s)
-  ✓  31 [chromium] › rules.spec.ts:492:5 › TC-G4-1 urgent 4 : normal 1 by data-seq (paused → normal 10 → urgent 5 → urgent 5 → resume) (5.7s)
-  ✓  32 [chromium] › rules.spec.ts:523:5 › TC-G4-2 no normal waiting → urgent picked back to back (data-seq 1–10 all urgent) (4.9s)
-  ✓  33 [chromium] › rules.spec.ts:545:5 › TC-G5-1 fail2 → OK after 3 attempts · ok → 1 attempt (7.1s)
-  ✓  34 [chromium] › rules.spec.ts:571:5 › TC-G5-2 poison → ERROR after 3 attempts · rest of the batch done · resubmit = new item (5.9s)
-  ✓  35 [chromium] › rules.spec.ts:598:5 › TC-G6-1 P + n = 199 and 200 accepted · 201 → 429 Retry-After 60 · telemetry-pending 200 (8.3s)
-  ✓  36 [chromium] › rules.spec.ts:629:5 › TC-G6-2 queue full (pending 200) → urgent 5 still accepted · normal 9 → 429 Retry-After 120 (5.1s)
+  ✓  29 [chromium] › rules.spec.ts:457:5 › TC-G3-1 urgent batch of 5 accepted · every row data-urgent="true" (3.2s)
+  ✘  30 [chromium] › rules.spec.ts:472:5 › TC-G3-2 urgent batch of 6 rejected · submit-error · no rows (3.0s)
+  ✘  31 [chromium] › rules.spec.ts:492:5 › TC-G4-1 urgent 4 : normal 1 by data-seq (paused → normal 10 → urgent 5 → urgent 5 → resume) (6.0s)
+  ✓  32 [chromium] › rules.spec.ts:523:5 › TC-G4-2 no normal waiting → urgent picked back to back (data-seq 1–10 all urgent) (5.1s)
+  ✓  33 [chromium] › rules.spec.ts:545:5 › TC-G5-1 fail2 → OK after 3 attempts · ok → 1 attempt (7.2s)
+  ✓  34 [chromium] › rules.spec.ts:571:5 › TC-G5-2 poison → ERROR after 3 attempts · rest of the batch done · resubmit = new item (6.0s)
+  ✘  35 [chromium] › rules.spec.ts:598:5 › TC-G6-1 P + n = 199 and 200 accepted · 201 → 429 Retry-After 60 · telemetry-pending 200 (5.9s)
+  ✓  36 [chromium] › rules.spec.ts:629:5 › TC-G6-2 queue full (pending 200) → urgent 5 still accepted · normal 9 → 429 Retry-After 120 (5.4s)
   ✓  37 [chromium] › rules.spec.ts:660:5 › TC-G8-1 override reason 9 → override-error · 10 · 11 → OK · data-original-status WARN (8.3s)
   ✓  38 [chromium] › rules.spec.ts:689:5 › TC-G8-2 staff1 cannot override: no override-open · POST /api/override → 403 (4.5s)
   ✓  39 [chromium] › rules.spec.ts:740:5 › TC-G9-1 ok_rate: INVALID / ERROR not counted · NA · follows override (U1 70.0 → 80.0 · U2 NA none) (9.2s)
   ✓  40 [chromium] › rules.spec.ts:761:5 › TC-G9-2 half up at the midpoint: 277 OK + 123 WARN = 69.25 % → 69.3 · red (17.4s)
-  ✓  41 [chromium] › rules.spec.ts:778:7 › TC-G10-1 0.1 below the threshold: 51 OK + 22 WARN → 69.9 · red (8.0s)
-  ✓  42 [chromium] › rules.spec.ts:778:7 › TC-G10-2 at the threshold: 7 OK + 3 WARN → 70.0 · none (5.4s)
-  ✓  43 [chromium] › rules.spec.ts:778:7 › TC-G10-3 0.1 above the threshold: 47 OK + 20 WARN → 70.1 · none (6.8s)
-  ✓  44 [chromium] › rules.spec.ts:791:5 › TC-G11-1 CSV header date,unit,total,ok,warn,alert,invalid,error,ok_rate · every cell = report-row (7.4s)
+  ✓  41 [chromium] › rules.spec.ts:778:7 › TC-G10-1 0.1 below the threshold: 51 OK + 22 WARN → 69.9 · red (7.0s)
+  ✓  42 [chromium] › rules.spec.ts:778:7 › TC-G10-2 at the threshold: 7 OK + 3 WARN → 70.0 · none (5.5s)
+  ✓  43 [chromium] › rules.spec.ts:778:7 › TC-G10-3 0.1 above the threshold: 47 OK + 20 WARN → 70.1 · none (7.0s)
+  ✓  44 [chromium] › rules.spec.ts:791:5 › TC-G11-1 CSV header date,unit,total,ok,warn,alert,invalid,error,ok_rate · every cell = report-row (7.5s)
   ✓  45 [chromium] › rules.spec.ts:818:5 › TC-G12-1 roles: staff2 no U1 · staff1 no /telemetry · admin1 no submit / override / report · reviewer1 both units (11.3s)
-  ✓  46 [chromium] › rules.spec.ts:877:5 › TC-LB-1 30 items → 2 upstream-rows data-count > 0 · nginx_access.log has 2 upstreams, last field = STUDENT_TAG (7.8s)
-  ✓  47 [chromium] › rules.spec.ts:905:5 › TC-FO-1 stop mock-ai-1 → 20 + 1 items final, no ERROR · /telemetry mock-ai-1 down · mock-ai-0 up (43.4s)
+  ✓  46 [chromium] › rules.spec.ts:877:5 › TC-LB-1 30 items → 2 upstream-rows data-count > 0 · nginx_access.log has 2 upstreams, last field = STUDENT_TAG (7.9s)
+  ✓  47 [chromium] › rules.spec.ts:905:5 › TC-FO-1 stop mock-ai-1 → 20 + 1 items final, no ERROR · /telemetry mock-ai-1 down · mock-ai-0 up (43.5s)
 
-  47 passed (5.7m)
+
+  1) [chromium] › rules.spec.ts:472:5 › TC-G3-2 urgent batch of 6 rejected · submit-error · no rows 
+
+    Error: urgent 6 accepted (HTTP 200)
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: false
+    Received: true
+
+      474 |   try {
+      475 |     const r = await submitBatch(s.page, imgs(range(1, 6).map((i) => `r11_w1_p1_u${i}.jpg`)), true);
+    > 476 |     expect(r.accepted, `urgent 6 accepted (HTTP ${r.status})`).toBe(false);
+          |                                                                ^
+      477 |     expect(r.error, 'submit-error').not.toBe('');
+      478 |     await sleep(1000);
+      479 |     expect((await resultRows(s.page)).length, 'rows after the rejected urgent batch').toBe(0);
+        at /workspace/plans/repo-16a/hw/test/e2e/rules.spec.ts:476:64
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/rules-TC-G3-2-urgent-batch-15d35-ed-·-submit-error-·-no-rows-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/rules-TC-G3-2-urgent-batch-15d35-ed-·-submit-error-·-no-rows-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/rules-TC-G3-2-urgent-batch-15d35-ed-·-submit-error-·-no-rows-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/rules-TC-G3-2-urgent-batch-15d35-ed-·-submit-error-·-no-rows-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [chromium] › rules.spec.ts:492:5 › TC-G4-1 urgent 4 : normal 1 by data-seq (paused → normal 10 → urgent 5 → urgent 5 → resume) 
+
+    Error: U/N by data-seq
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "UUUUNUUUUNUUNNNNNNNN"
+    Received: "UUUUUNUUUUUNNNNNNNNN"
+
+      509 |     const pattern = order.map((x) => (x.urgent === 'true' ? 'U' : 'N')).join('');
+      510 |     note(`pick order: ${pattern}`);
+    > 511 |     expect(pattern, 'U/N by data-seq').toBe('UUUUNUUUUNUUNNNNNNNN');
+          |                                        ^
+      512 |     const short = (x: Row) => x.item.replace(/^r11_w1_p1_|\.jpg$/g, '');
+      513 |     expect(order.map(short), 'items by data-seq (TEST-DATA)').toEqual([
+      514 |       'u01', 'u02', 'u03', 'u04', 'n01', 'u05', 'u06', 'u07', 'u08', 'n02', 'u09', 'u10',
+        at /workspace/plans/repo-16a/hw/test/e2e/rules.spec.ts:511:40
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/rules-TC-G4-1-urgent-4-nor-77479-gent-5-→-urgent-5-→-resume--chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/rules-TC-G4-1-urgent-4-nor-77479-gent-5-→-urgent-5-→-resume--chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/rules-TC-G4-1-urgent-4-nor-77479-gent-5-→-urgent-5-→-resume--chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/rules-TC-G4-1-urgent-4-nor-77479-gent-5-→-urgent-5-→-resume--chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [chromium] › rules.spec.ts:598:5 › TC-G6-1 P + n = 199 and 200 accepted · 201 → 429 Retry-After 60 · telemetry-pending 200 
+
+    Error: P + n = 201 accepted (HTTP 200)
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: false
+    Received: true
+
+      611 |     expect(r200.accepted, `P + n = 200: HTTP ${r200.status} ${r200.error}`).toBe(true);
+      612 |     const r201 = await submitBatch(s.page, [img('r11_w1_p1_21.jpg')]);
+    > 613 |     expect(r201.accepted, `P + n = 201 accepted (HTTP ${r201.status})`).toBe(false);
+          |                                                                         ^
+      614 |     expect(r201.status, 'P + n = 201 HTTP').toBe(429);
+      615 |     expect(r201.retryAfter, 'Retry-After').toBe('60');
+      616 |     expect(r201.error, 'submit-error').not.toBe('');
+        at /workspace/plans/repo-16a/hw/test/e2e/rules.spec.ts:613:73
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/rules-TC-G6-1-P-n-199-and--bc9b5--60-·-telemetry-pending-200-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/rules-TC-G6-1-P-n-199-and--bc9b5--60-·-telemetry-pending-200-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/rules-TC-G6-1-P-n-199-and--bc9b5--60-·-telemetry-pending-200-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/rules-TC-G6-1-P-n-199-and--bc9b5--60-·-telemetry-pending-200-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3 failed
+    [chromium] › rules.spec.ts:472:5 › TC-G3-2 urgent batch of 6 rejected · submit-error · no rows ─
+    [chromium] › rules.spec.ts:492:5 › TC-G4-1 urgent 4 : normal 1 by data-seq (paused → normal 10 → urgent 5 → urgent 5 → resume) 
+    [chromium] › rules.spec.ts:598:5 › TC-G6-1 P + n = 199 and 200 accepted · 201 → 429 Retry-After 60 · telemetry-pending 200 
+  44 passed (5.7m)

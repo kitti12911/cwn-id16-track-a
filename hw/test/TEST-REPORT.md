@@ -1,6 +1,6 @@
 # Test Report · BloodCount (ข้อ 9)
 
-**รอบที่รัน:** 2026-12-15 13:56 UTC · 11.8 นาที · Playwright 48 ข้อ (โหมดจำลอง) · **commit:** `{{COMMIT}}` · **โหมด:** `AI_MODE=mock` · `PROBLEM=09` · `BUG_MODE=0` (TC-GPU-1
+**รอบที่รัน:** 2026-12-15 15:10 UTC · 11.8 นาที · Playwright 48 ข้อ (โหมดจำลอง) · **commit:** `{{COMMIT}}` · **โหมด:** `AI_MODE=mock` · `PROBLEM=09` · `BUG_MODE=0` (TC-GPU-1
 รันในโหมด GPU ระยะ C1)
 **คำสั่ง:** `cd hw/test/e2e && npx playwright test --reporter=list,json` · ผลดิบ `test/evidence/results.json`  
 **แผน:** [TEST-PLAN.md](TEST-PLAN.md) · GIF ทุกข้อใน `hw/evidence/gif/` (10 fps · กว้าง 960 px · ≤ 3 MB · ≤ 20 วินาที)
@@ -13,7 +13,7 @@
 | ผ่าน | 48 |
 | ไม่ผ่าน | 0 (เว็บผิด 0 · แผนผิด 0 · สคริปต์ผิด 0) · รอโหมด GPU 1 (TC-GPU-1) |
 | Test Case ขั้นต่ำของโจทย์ (EC-1) | 20 / 20 |
-| ขนาด GIF รวม (EC-6) | 45.1 MB (เพดาน 90 MB) |
+| ขนาด GIF รวม (EC-6) | 45.3 MB (เพดาน 90 MB) |
 
 สาเหตุของข้อที่ไม่ผ่าน: **เว็บผิด** = เว็บทำต่างจาก Requirement · **แผนผิด** = ผลที่คาดใน Test Plan ผิด · **สคริปต์ผิด**
 = สคริปต์ Playwright ผิดหรือไม่เสถียร

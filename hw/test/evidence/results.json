@@ -114,7 +114,7 @@
               "annotations": [
                 {
                   "type": "recorded_ms",
-                  "description": "5730"
+                  "description": "5903"
                 }
               ],
               "expectedStatus": "passed",
@@ -125,32 +125,28 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5829,
+                  "duration": 6004,
                   "errors": [],
-                  "stdout": [
-                    {
-                      "buffer": "Zml4dHVyZXMg4oaSIC93b3Jrc3BhY2UvcGxhbnMvcmVwby0xNmEvaHcvdGVzdC9lMmUvZml4dHVyZXMtb3V0ICg0NzAgZmlsZXMpCg=="
-                    }
-                  ],
+                  "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:56:13.855Z",
+                  "startTime": "2026-12-15T15:10:58.826Z",
                   "annotations": [
                     {
                       "type": "recorded_ms",
-                      "description": "5730"
+                      "description": "5903"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R1-1-rbc-11-·-plt-1-·-wbc-1-·-r11-w1-p1-jpg-→-OK-chromium/videos/page@2111e3054f06df1923e6a906542f040f.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R1-1-rbc-11-·-plt-1-·-wbc-1-·-r11-w1-p1-jpg-→-OK-chromium/videos/page@73aa4b113fcb32688b004cc9b1f3bcf9.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R1-1-rbc-11-·-plt-1-·-wbc-1-·-r11-w1-p1-jpg-→-OK-chromium/videos/page@3161b55a81daebe44d246451e5f3bc07.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R1-1-rbc-11-·-plt-1-·-wbc-1-·-r11-w1-p1-jpg-→-OK-chromium/videos/page@fac22980016ede85f82461c80bb890fc.webm"
                     }
                   ]
                 }
@@ -173,7 +169,7 @@
               "annotations": [
                 {
                   "type": "recorded_ms",
-                  "description": "5419"
+                  "description": "5478"
                 }
               ],
               "expectedStatus": "passed",
@@ -184,28 +180,28 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5482,
+                  "duration": 5534,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:56:21.386Z",
+                  "startTime": "2026-12-15T15:11:05.205Z",
                   "annotations": [
                     {
                       "type": "recorded_ms",
-                      "description": "5419"
+                      "description": "5478"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R1-2-wbc-2-·-r11-w2-p1-jpg-→-WARN-chromium/videos/page@655a97952f545bef6b0daeb04ac50d9b.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R1-2-wbc-2-·-r11-w2-p1-jpg-→-WARN-chromium/videos/page@fcb5826b903234b9e3497e7a870d5470.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R1-2-wbc-2-·-r11-w2-p1-jpg-→-WARN-chromium/videos/page@71479b13193643553931998031aa5934.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R1-2-wbc-2-·-r11-w2-p1-jpg-→-WARN-chromium/videos/page@05a4d18a355981f94aa621206df612c3.webm"
                     }
                   ]
                 }
@@ -228,7 +224,7 @@
               "annotations": [
                 {
                   "type": "recorded_ms",
-                  "description": "5348"
+                  "description": "5577"
                 }
               ],
               "expectedStatus": "passed",
@@ -239,28 +235,28 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5411,
+                  "duration": 5620,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:56:26.879Z",
+                  "startTime": "2026-12-15T15:11:10.751Z",
                   "annotations": [
                     {
                       "type": "recorded_ms",
-                      "description": "5348"
+                      "description": "5577"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R1-3-wbc-3-·-r11-w3-p1-jpg-→-ALERT-chromium/videos/page@f1dc68144af5f4d6c13cd3bbf327edac.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R1-3-wbc-3-·-r11-w3-p1-jpg-→-ALERT-chromium/videos/page@cb6784e25242548c2ffb59df921bf157.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R1-3-wbc-3-·-r11-w3-p1-jpg-→-ALERT-chromium/videos/page@6bbddedd94803260fb0cf985284ad959.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R1-3-wbc-3-·-r11-w3-p1-jpg-→-ALERT-chromium/videos/page@df80898bfb3c2656c8ebe125ed3d291a.webm"
                     }
                   ]
                 }
@@ -283,7 +279,7 @@
               "annotations": [
                 {
                   "type": "recorded_ms",
-                  "description": "5421"
+                  "description": "5699"
                 }
               ],
               "expectedStatus": "passed",
@@ -294,28 +290,28 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5467,
+                  "duration": 5767,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:56:32.302Z",
+                  "startTime": "2026-12-15T15:11:16.385Z",
                   "annotations": [
                     {
                       "type": "recorded_ms",
-                      "description": "5421"
+                      "description": "5699"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R1-4-wbc-4-·-r11-w4-p1-jpg-→-ALERT-chromium/videos/page@0cd83927e8da01b9e800e289d8977bca.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R1-4-wbc-4-·-r11-w4-p1-jpg-→-ALERT-chromium/videos/page@f24c435520354157ddb1b262ec00b610.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R1-4-wbc-4-·-r11-w4-p1-jpg-→-ALERT-chromium/videos/page@11c3ed235c51d009b164777845cdb28d.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R1-4-wbc-4-·-r11-w4-p1-jpg-→-ALERT-chromium/videos/page@6ee321c625927978755e44ec51f92252.webm"
                     }
                   ]
                 }
@@ -338,7 +334,7 @@
               "annotations": [
                 {
                   "type": "recorded_ms",
-                  "description": "5408"
+                  "description": "5609"
                 }
               ],
               "expectedStatus": "passed",
@@ -349,28 +345,28 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5457,
+                  "duration": 5668,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:56:37.780Z",
+                  "startTime": "2026-12-15T15:11:22.167Z",
                   "annotations": [
                     {
                       "type": "recorded_ms",
-                      "description": "5408"
+                      "description": "5609"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R2-1-rbc-11-·-wbc-1-·-plt-3-·-r11-w1-p3-jpg-→-OK-chromium/videos/page@ff06d38bc338e1635fe14812bb946a2a.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R2-1-rbc-11-·-wbc-1-·-plt-3-·-r11-w1-p3-jpg-→-OK-chromium/videos/page@c574abc0601b174d63cbc3cf8f4cf20c.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R2-1-rbc-11-·-wbc-1-·-plt-3-·-r11-w1-p3-jpg-→-OK-chromium/videos/page@ca609a9566d07fa9ab20c9ad7ba2ec8e.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R2-1-rbc-11-·-wbc-1-·-plt-3-·-r11-w1-p3-jpg-→-OK-chromium/videos/page@09c614de4d7130782766fde5c6bab282.webm"
                     }
                   ]
                 }
@@ -393,7 +389,7 @@
               "annotations": [
                 {
                   "type": "recorded_ms",
-                  "description": "5517"
+                  "description": "5677"
                 }
               ],
               "expectedStatus": "passed",
@@ -404,28 +400,28 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5579,
+                  "duration": 5725,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:56:43.248Z",
+                  "startTime": "2026-12-15T15:11:27.846Z",
                   "annotations": [
                     {
                       "type": "recorded_ms",
-                      "description": "5517"
+                      "description": "5677"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R2-2-plt-4-·-r11-w1-p4-jpg-→-WARN-chromium/videos/page@c18f555df18692b1b976ddb26d2b5aff.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R2-2-plt-4-·-r11-w1-p4-jpg-→-WARN-chromium/videos/page@5615e15ebd5b61577f69e1cbab5dcb2c.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R2-2-plt-4-·-r11-w1-p4-jpg-→-WARN-chromium/videos/page@811f8b743e7992022fb5de971c76321b.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R2-2-plt-4-·-r11-w1-p4-jpg-→-WARN-chromium/videos/page@0756924e0382453be4efc788e2962480.webm"
                     }
                   ]
                 }
@@ -448,7 +444,7 @@
               "annotations": [
                 {
                   "type": "recorded_ms",
-                  "description": "5458"
+                  "description": "5472"
                 }
               ],
               "expectedStatus": "passed",
@@ -459,28 +455,28 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5516,
+                  "duration": 5520,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:56:48.838Z",
+                  "startTime": "2026-12-15T15:11:33.585Z",
                   "annotations": [
                     {
                       "type": "recorded_ms",
-                      "description": "5458"
+                      "description": "5472"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R2-3-plt-5-·-r11-w1-p5-jpg-→-WARN-chromium/videos/page@fd76a10fade9657ac62126b55df7147e.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R2-3-plt-5-·-r11-w1-p5-jpg-→-WARN-chromium/videos/page@c7f60eb2ae8529e77b165359c4a8c8b1.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R2-3-plt-5-·-r11-w1-p5-jpg-→-WARN-chromium/videos/page@900b8dcabfa7aca57d4ed842e5804a0c.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R2-3-plt-5-·-r11-w1-p5-jpg-→-WARN-chromium/videos/page@b6abbb2e145c8ad780b70aeb8a72b031.webm"
                     }
                   ]
                 }
@@ -503,7 +499,7 @@
               "annotations": [
                 {
                   "type": "recorded_ms",
-                  "description": "5480"
+                  "description": "5555"
                 }
               ],
               "expectedStatus": "passed",
@@ -514,28 +510,28 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5528,
+                  "duration": 5602,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:56:54.365Z",
+                  "startTime": "2026-12-15T15:11:39.128Z",
                   "annotations": [
                     {
                       "type": "recorded_ms",
-                      "description": "5480"
+                      "description": "5555"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-1-wbc-1-·-plt-1-·-rbc-4-·-r4-w1-p1-jpg-→-ALERT-chromium/videos/page@1898c17fcfb6b7832e7b1c47b9a606c6.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-1-wbc-1-·-plt-1-·-rbc-4-·-r4-w1-p1-jpg-→-ALERT-chromium/videos/page@64d03353893cd120a95e3e93cb3e25a0.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-1-wbc-1-·-plt-1-·-rbc-4-·-r4-w1-p1-jpg-→-ALERT-chromium/videos/page@ccbf181533525a219c356480409f1ad0.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-1-wbc-1-·-plt-1-·-rbc-4-·-r4-w1-p1-jpg-→-ALERT-chromium/videos/page@a42e9040c8581dbbb831508a729d2704.webm"
                     }
                   ]
                 }
@@ -558,7 +554,7 @@
               "annotations": [
                 {
                   "type": "recorded_ms",
-                  "description": "5366"
+                  "description": "5461"
                 }
               ],
               "expectedStatus": "passed",
@@ -569,28 +565,28 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5417,
+                  "duration": 5510,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:56:59.907Z",
+                  "startTime": "2026-12-15T15:11:44.745Z",
                   "annotations": [
                     {
                       "type": "recorded_ms",
-                      "description": "5366"
+                      "description": "5461"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-2-rbc-5-·-r5-w1-p1-jpg-→-WARN-chromium/videos/page@3168e8c0d2254887e81fe27ca732e555.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-2-rbc-5-·-r5-w1-p1-jpg-→-WARN-chromium/videos/page@5ed90e5d234aba5a29169ec7e780e424.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-2-rbc-5-·-r5-w1-p1-jpg-→-WARN-chromium/videos/page@bfc585f7b1f74508e12343255a8f7909.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-2-rbc-5-·-r5-w1-p1-jpg-→-WARN-chromium/videos/page@312e5c955a90ba14a95944cd12d4c1ee.webm"
                     }
                   ]
                 }
@@ -613,7 +609,7 @@
               "annotations": [
                 {
                   "type": "recorded_ms",
-                  "description": "5387"
+                  "description": "5553"
                 }
               ],
               "expectedStatus": "passed",
@@ -624,28 +620,28 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5445,
+                  "duration": 5612,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:57:05.338Z",
+                  "startTime": "2026-12-15T15:11:50.277Z",
                   "annotations": [
                     {
                       "type": "recorded_ms",
-                      "description": "5387"
+                      "description": "5553"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-3-rbc-6-·-r6-w1-p1-jpg-→-WARN-chromium/videos/page@532f176527792bd921dd1a315b97ccbf.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-3-rbc-6-·-r6-w1-p1-jpg-→-WARN-chromium/videos/page@1e47a4dd126c349b530801e5d277d293.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-3-rbc-6-·-r6-w1-p1-jpg-→-WARN-chromium/videos/page@9cc367cd1f2536b30bb78d22f0b43a2a.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-3-rbc-6-·-r6-w1-p1-jpg-→-WARN-chromium/videos/page@b7c0a6946547f3fde657b63f87d9c664.webm"
                     }
                   ]
                 }
@@ -668,7 +664,7 @@
               "annotations": [
                 {
                   "type": "recorded_ms",
-                  "description": "5373"
+                  "description": "5593"
                 }
               ],
               "expectedStatus": "passed",
@@ -679,28 +675,28 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5430,
+                  "duration": 5648,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:57:10.796Z",
+                  "startTime": "2026-12-15T15:11:55.906Z",
                   "annotations": [
                     {
                       "type": "recorded_ms",
-                      "description": "5373"
+                      "description": "5593"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-4-rbc-7-·-r7-w1-p1-jpg-→-WARN-chromium/videos/page@4911651473f3c9287ade1644cf086051.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-4-rbc-7-·-r7-w1-p1-jpg-→-WARN-chromium/videos/page@57a037a9789702160816565732ef4ddc.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-4-rbc-7-·-r7-w1-p1-jpg-→-WARN-chromium/videos/page@a6c745dee383578b387bd37e19008f73.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-4-rbc-7-·-r7-w1-p1-jpg-→-WARN-chromium/videos/page@4975af956636631ef9fd55b955e65a8c.webm"
                     }
                   ]
                 }
@@ -723,7 +719,7 @@
               "annotations": [
                 {
                   "type": "recorded_ms",
-                  "description": "5460"
+                  "description": "5580"
                 }
               ],
               "expectedStatus": "passed",
@@ -734,28 +730,28 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5513,
+                  "duration": 5629,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:57:16.239Z",
+                  "startTime": "2026-12-15T15:12:01.571Z",
                   "annotations": [
                     {
                       "type": "recorded_ms",
-                      "description": "5460"
+                      "description": "5580"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-5-rbc-8-·-r8-w1-p1-jpg-→-OK-chromium/videos/page@bd15311f31b7e9ae95b68ac11bba44df.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-5-rbc-8-·-r8-w1-p1-jpg-→-OK-chromium/videos/page@def4c2c60b711738a7d9800eec381b8b.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-5-rbc-8-·-r8-w1-p1-jpg-→-OK-chromium/videos/page@12b6b9dc8aa3e26f9899d655d9b933fc.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-5-rbc-8-·-r8-w1-p1-jpg-→-OK-chromium/videos/page@8faf4ea1b8a9856da914a96e4376f406.webm"
                     }
                   ]
                 }
@@ -778,7 +774,7 @@
               "annotations": [
                 {
                   "type": "recorded_ms",
-                  "description": "5404"
+                  "description": "5580"
                 }
               ],
               "expectedStatus": "passed",
@@ -789,28 +785,28 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5451,
+                  "duration": 5626,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:57:21.764Z",
+                  "startTime": "2026-12-15T15:12:07.212Z",
                   "annotations": [
                     {
                       "type": "recorded_ms",
-                      "description": "5404"
+                      "description": "5580"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-6-rbc-9-·-r9-w1-p1-jpg-→-OK-chromium/videos/page@fab35081477bd5325b366a6411462328.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-6-rbc-9-·-r9-w1-p1-jpg-→-OK-chromium/videos/page@ea92150b087927575414de5aae481c99.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-6-rbc-9-·-r9-w1-p1-jpg-→-OK-chromium/videos/page@76e44d1715a4a3b99f52fa2477b4d6ad.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R3-6-rbc-9-·-r9-w1-p1-jpg-→-OK-chromium/videos/page@9da6a1dffb46b608b0eee640ce7f0e06.webm"
                     }
                   ]
                 }
@@ -833,7 +829,7 @@
               "annotations": [
                 {
                   "type": "recorded_ms",
-                  "description": "5388"
+                  "description": "5505"
                 }
               ],
               "expectedStatus": "passed",
@@ -844,28 +840,28 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5435,
+                  "duration": 5554,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:57:27.229Z",
+                  "startTime": "2026-12-15T15:12:12.851Z",
                   "annotations": [
                     {
                       "type": "recorded_ms",
-                      "description": "5388"
+                      "description": "5505"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-1-T-0-·-r0-w0-p0-jpg-→-INVALID-chromium/videos/page@be373bd9bcc8e244dfd3ebd05cc6e8c6.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-1-T-0-·-r0-w0-p0-jpg-→-INVALID-chromium/videos/page@5e9aa0e130518277436063c3f97b9fd8.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-1-T-0-·-r0-w0-p0-jpg-→-INVALID-chromium/videos/page@5c7fd9a280a76f6ca4047793064b4d3b.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-1-T-0-·-r0-w0-p0-jpg-→-INVALID-chromium/videos/page@64d42e2c72b4c008f8b505afe21bf32e.webm"
                     }
                   ]
                 }
@@ -888,7 +884,7 @@
               "annotations": [
                 {
                   "type": "recorded_ms",
-                  "description": "5426"
+                  "description": "5548"
                 }
               ],
               "expectedStatus": "passed",
@@ -899,28 +895,28 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5472,
+                  "duration": 5600,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:57:32.681Z",
+                  "startTime": "2026-12-15T15:12:18.420Z",
                   "annotations": [
                     {
                       "type": "recorded_ms",
-                      "description": "5426"
+                      "description": "5548"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-2-T-1-→-ALERT-R3-·-r0-w1-p0-jpg-→-ALERT-chromium/videos/page@5e3f1cd1a6c6d2a6203fa0403c4f9392.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-2-T-1-→-ALERT-R3-·-r0-w1-p0-jpg-→-ALERT-chromium/videos/page@8b93f9f1f9381b6e701e4c9b961c808c.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-2-T-1-→-ALERT-R3-·-r0-w1-p0-jpg-→-ALERT-chromium/videos/page@1ab3cc30ab8e68fa8f005258a938bbcc.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-2-T-1-→-ALERT-R3-·-r0-w1-p0-jpg-→-ALERT-chromium/videos/page@8a46ea62f2666c1d6b6df3ec675cb69a.webm"
                     }
                   ]
                 }
@@ -943,7 +939,7 @@
               "annotations": [
                 {
                   "type": "recorded_ms",
-                  "description": "5367"
+                  "description": "5492"
                 }
               ],
               "expectedStatus": "passed",
@@ -954,28 +950,28 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5413,
+                  "duration": 5536,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:57:38.170Z",
+                  "startTime": "2026-12-15T15:12:24.034Z",
                   "annotations": [
                     {
                       "type": "recorded_ms",
-                      "description": "5367"
+                      "description": "5492"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-3-T-39-·-r37-w1-p1-jpg-→-OK-chromium/videos/page@c5b3a3f74f9626d263e5708e260ad25f.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-3-T-39-·-r37-w1-p1-jpg-→-OK-chromium/videos/page@07bf469408c96374010544bb8e38d38d.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-3-T-39-·-r37-w1-p1-jpg-→-OK-chromium/videos/page@f3471f5d277a0c90e453f7e84ee4e51d.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-3-T-39-·-r37-w1-p1-jpg-→-OK-chromium/videos/page@80b3bf8b6f657b19ed32de80c3f4e399.webm"
                     }
                   ]
                 }
@@ -998,7 +994,7 @@
               "annotations": [
                 {
                   "type": "recorded_ms",
-                  "description": "5410"
+                  "description": "5458"
                 }
               ],
               "expectedStatus": "passed",
@@ -1009,28 +1005,28 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5455,
+                  "duration": 5503,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:57:43.596Z",
+                  "startTime": "2026-12-15T15:12:29.584Z",
                   "annotations": [
                     {
                       "type": "recorded_ms",
-                      "description": "5410"
+                      "description": "5458"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-4-T-40-·-r38-w1-p1-jpg-→-OK-chromium/videos/page@76e14eddb4c5463b8a5d4f37651e44f8.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-4-T-40-·-r38-w1-p1-jpg-→-OK-chromium/videos/page@2b660cbf7b0c0fd3a539488d3cc2d4d4.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-4-T-40-·-r38-w1-p1-jpg-→-OK-chromium/videos/page@c5e897cc3a6aaf649cd56fa6d167fa32.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-4-T-40-·-r38-w1-p1-jpg-→-OK-chromium/videos/page@28a227f51834325b43ef6a725377cd42.webm"
                     }
                   ]
                 }
@@ -1053,7 +1049,7 @@
               "annotations": [
                 {
                   "type": "recorded_ms",
-                  "description": "5410"
+                  "description": "5454"
                 }
               ],
               "expectedStatus": "passed",
@@ -1064,28 +1060,28 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5453,
+                  "duration": 5505,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:57:49.065Z",
+                  "startTime": "2026-12-15T15:12:35.103Z",
                   "annotations": [
                     {
                       "type": "recorded_ms",
-                      "description": "5410"
+                      "description": "5454"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-5-T-41-·-r39-w1-p1-jpg-→-INVALID-chromium/videos/page@ed1905990ef0879bf1ba0da88911b53e.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-5-T-41-·-r39-w1-p1-jpg-→-INVALID-chromium/videos/page@434165182a3ec90c52b88c51092f7ea2.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-5-T-41-·-r39-w1-p1-jpg-→-INVALID-chromium/videos/page@25837cf137e3606d1990b1f403f03e2a.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-5-T-41-·-r39-w1-p1-jpg-→-INVALID-chromium/videos/page@fb5503224e42993ad0b7cfbcbdd07100.webm"
                     }
                   ]
                 }
@@ -1108,7 +1104,7 @@
               "annotations": [
                 {
                   "type": "recorded_ms",
-                  "description": "5415"
+                  "description": "5464"
                 }
               ],
               "expectedStatus": "passed",
@@ -1119,28 +1115,28 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5481,
+                  "duration": 5512,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:57:54.533Z",
+                  "startTime": "2026-12-15T15:12:40.624Z",
                   "annotations": [
                     {
                       "type": "recorded_ms",
-                      "description": "5415"
+                      "description": "5464"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-6-T-2-above-T-1-→-ALERT-R3-·-r0-w1-p1-jpg-→-ALERT-chromium/videos/page@8e4b75d2c42495cd067e5953dfd9dc43.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-6-T-2-above-T-1-→-ALERT-R3-·-r0-w1-p1-jpg-→-ALERT-chromium/videos/page@a1216a988fea784f9a77aa84969bf5ca.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-6-T-2-above-T-1-→-ALERT-R3-·-r0-w1-p1-jpg-→-ALERT-chromium/videos/page@4afe04df5bb3b184a0317b7c2286601d.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-R4-6-T-2-above-T-1-→-ALERT-R3-·-r0-w1-p1-jpg-→-ALERT-chromium/videos/page@486b0196477cb7a7e9fcea01912f528e.webm"
                     }
                   ]
                 }
@@ -1163,7 +1159,7 @@
               "annotations": [
                 {
                   "type": "recorded_ms",
-                  "description": "5454"
+                  "description": "5478"
                 }
               ],
               "expectedStatus": "passed",
@@ -1174,28 +1170,28 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5501,
+                  "duration": 5525,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:58:00.031Z",
+                  "startTime": "2026-12-15T15:12:46.149Z",
                   "annotations": [
                     {
                       "type": "recorded_ms",
-                      "description": "5454"
+                      "description": "5478"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-PRI-1-T-42-wbc-3-→--1cfad-7-·-r39-w3-p0-jpg-→-INVALID-chromium/videos/page@fca6508a9424ac7a3330106f92b5adf9.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-PRI-1-T-42-wbc-3-→--1cfad-7-·-r39-w3-p0-jpg-→-INVALID-chromium/videos/page@1a830b4d570f635b01ca8de862ffa045.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-PRI-1-T-42-wbc-3-→--1cfad-7-·-r39-w3-p0-jpg-→-INVALID-chromium/videos/page@775d7d48a04d56f59d80f0df8030b07f.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-PRI-1-T-42-wbc-3-→--1cfad-7-·-r39-w3-p0-jpg-→-INVALID-chromium/videos/page@b31a566e1058ceb95e40befd8227ce7a.webm"
                     }
                   ]
                 }
@@ -1218,7 +1214,7 @@
               "annotations": [
                 {
                   "type": "recorded_ms",
-                  "description": "5374"
+                  "description": "5481"
                 }
               ],
               "expectedStatus": "passed",
@@ -1229,28 +1225,28 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5437,
+                  "duration": 5545,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:58:05.546Z",
+                  "startTime": "2026-12-15T15:12:51.692Z",
                   "annotations": [
                     {
                       "type": "recorded_ms",
-                      "description": "5374"
+                      "description": "5481"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-MOCK-1-name-not-in--8ff4d--r12-w1-p1-·-slide-jpg-→-OK-chromium/videos/page@36793de78ee862dd479fefd357708b13.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-MOCK-1-name-not-in--8ff4d--r12-w1-p1-·-slide-jpg-→-OK-chromium/videos/page@56829fad491adc4f708959bf12381817.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-MOCK-1-name-not-in--8ff4d--r12-w1-p1-·-slide-jpg-→-OK-chromium/videos/page@af049a7d77075d49dca297f51275abef.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/min-TC-MOCK-1-name-not-in--8ff4d--r12-w1-p1-·-slide-jpg-→-OK-chromium/videos/page@1456330cefdeb2d9e92a373d7b0a113c.webm"
                     }
                   ]
                 }
@@ -1287,33 +1283,33 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 8733,
+                  "duration": 8991,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:58:11.038Z",
+                  "startTime": "2026-12-15T15:12:57.299Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-SYS-1-health-200--9b37e--tag-·-mock-·-commit-·-UTC--chromium/videos/page@1cf954857614b804b58c729656ee3b96.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-SYS-1-health-200--9b37e--tag-·-mock-·-commit-·-UTC--chromium/videos/page@202eceab015319fba7545c0fad0a5cb7.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-SYS-1-health-200--9b37e--tag-·-mock-·-commit-·-UTC--chromium/videos/page@d27516d4322b50ce5c3b53abe3d95b6d.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-SYS-1-health-200--9b37e--tag-·-mock-·-commit-·-UTC--chromium/videos/page@48410b7230aaf7b6416ed4067c3d8b1f.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-SYS-1-health-200--9b37e--tag-·-mock-·-commit-·-UTC--chromium/videos/page@0a1f22e63b4aa6cf27ea4330b7dbe14c.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-SYS-1-health-200--9b37e--tag-·-mock-·-commit-·-UTC--chromium/videos/page@18c368a696ec19473a11f6f7fa95df3c.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-SYS-1-health-200--9b37e--tag-·-mock-·-commit-·-UTC--chromium/videos/page@aab5b1523469a44a49bfd3ce3f3cb243.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-SYS-1-health-200--9b37e--tag-·-mock-·-commit-·-UTC--chromium/videos/page@16d7e322b2a9912c606b3b4b790a9079.webm"
                     }
                   ]
                 }
@@ -1342,38 +1338,38 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 12256,
+                  "duration": 12510,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:58:19.797Z",
+                  "startTime": "2026-12-15T15:13:06.331Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-AUTH-1-4-accounts-59bf0-rd-→-login-error-no-session-chromium/videos/page@4bc4ea8f23ac62161a810a58664db423.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-AUTH-1-4-accounts-59bf0-rd-→-login-error-no-session-chromium/videos/page@e28f18cd6b470b36e36e7137ca0f03d8.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-AUTH-1-4-accounts-59bf0-rd-→-login-error-no-session-chromium/videos/page@8a3ce45a2d4109b7f1ec356a962d7825.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-AUTH-1-4-accounts-59bf0-rd-→-login-error-no-session-chromium/videos/page@ea0a6790c394ce10a3a9d91c93f26889.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-AUTH-1-4-accounts-59bf0-rd-→-login-error-no-session-chromium/videos/page@5e3a9f7c42b0487faa7aeff80073c528.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-AUTH-1-4-accounts-59bf0-rd-→-login-error-no-session-chromium/videos/page@775d234e05e630d0778593573bef8057.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-AUTH-1-4-accounts-59bf0-rd-→-login-error-no-session-chromium/videos/page@6bb284b556e3e23db962a5d0127da2f7.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-AUTH-1-4-accounts-59bf0-rd-→-login-error-no-session-chromium/videos/page@e473aebe70ce405a06e465ce4ddd150b.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-AUTH-1-4-accounts-59bf0-rd-→-login-error-no-session-chromium/videos/page@2cec8b4902e0f9e6cb9d402153351cec.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-AUTH-1-4-accounts-59bf0-rd-→-login-error-no-session-chromium/videos/page@6668e7feda9a7c01ef2ab099a0118c7f.webm"
                     }
                   ]
                 }
@@ -1402,18 +1398,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 16144,
+                  "duration": 16148,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:58:32.065Z",
+                  "startTime": "2026-12-15T15:13:18.854Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-UI-1-300-result-r-53e58-ort-date-today-Asia-Bangkok-chromium/videos/page@a14411241763cc79e32474bf4a4ae799.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-UI-1-300-result-r-53e58-ort-date-today-Asia-Bangkok-chromium/videos/page@c0ecf32f89f8b4b1f51cc0e9683eb17c.webm"
                     }
                   ]
                 }
@@ -1447,12 +1443,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4483,
+                  "duration": 4484,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:58:48.223Z",
+                  "startTime": "2026-12-15T15:13:35.014Z",
                   "annotations": [
                     {
                       "type": "note",
@@ -1463,7 +1459,7 @@
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G1-1-normal-batch-22855-·-30-rows-final-within-60-s-chromium/videos/page@dfb44c380cf5b32587cdb79302dd76da.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G1-1-normal-batch-22855-·-30-rows-final-within-60-s-chromium/videos/page@4256b18fb934dd944a62d3caff8541e6.webm"
                     }
                   ]
                 }
@@ -1497,12 +1493,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3292,
+                  "duration": 3385,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:58:52.721Z",
+                  "startTime": "2026-12-15T15:13:39.511Z",
                   "annotations": [
                     {
                       "type": "note",
@@ -1513,7 +1509,7 @@
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G1-2-batch-of-31--58fd3-ed-·-submit-error-·-no-rows-chromium/videos/page@5768995a5c1638d50c89d433ee6b0289.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G1-2-batch-of-31--58fd3-ed-·-submit-error-·-no-rows-chromium/videos/page@fd3ab3845b5515049806f72983e212fc.webm"
                     }
                   ]
                 }
@@ -1542,18 +1538,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3571,
+                  "duration": 3617,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:58:56.029Z",
+                  "startTime": "2026-12-15T15:13:42.908Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G2-1-image-of-exa-08e11-242-880-bytes-accepted-→-OK-chromium/videos/page@90abd43fcb020e2af4ce9c2caf842611.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G2-1-image-of-exa-08e11-242-880-bytes-accepted-→-OK-chromium/videos/page@37a2f04aabd64dbf146788fc31f82bda.webm"
                     }
                   ]
                 }
@@ -1582,18 +1578,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4121,
+                  "duration": 4138,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:58:59.611Z",
+                  "startTime": "2026-12-15T15:13:46.536Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G2-2-one-image-1--ae0c6-le-batch-rejected-·-no-rows-chromium/videos/page@07c3e86f9624dccfd46055043a722fa4.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G2-2-one-image-1--ae0c6-le-batch-rejected-·-no-rows-chromium/videos/page@bbbfde5cd5f86c1c8102fc46430f1fdf.webm"
                     }
                   ]
                 }
@@ -1622,18 +1618,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3194,
+                  "duration": 3221,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:59:03.744Z",
+                  "startTime": "2026-12-15T15:13:50.686Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G3-1-urgent-batch-d7ed3-every-row-data-urgent-true--chromium/videos/page@e94da24244c456c59c157787b6063d63.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G3-1-urgent-batch-d7ed3-every-row-data-urgent-true--chromium/videos/page@b7a0eb42c6c23aacc1f399100f435695.webm"
                     }
                   ]
                 }
@@ -1662,18 +1658,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4153,
+                  "duration": 4169,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:59:06.952Z",
+                  "startTime": "2026-12-15T15:13:53.918Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G3-2-urgent-batch-15d35-ed-·-submit-error-·-no-rows-chromium/videos/page@dfdd5c7ee580973c1d6b909368a8647c.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G3-2-urgent-batch-15d35-ed-·-submit-error-·-no-rows-chromium/videos/page@1f573b13210ec7906243c0d379088976.webm"
                     }
                   ]
                 }
@@ -1707,12 +1703,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5782,
+                  "duration": 5950,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:59:11.116Z",
+                  "startTime": "2026-12-15T15:13:58.100Z",
                   "annotations": [
                     {
                       "type": "note",
@@ -1723,7 +1719,7 @@
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G4-1-urgent-4-nor-77479-gent-5-→-urgent-5-→-resume--chromium/videos/page@72f7c6c7dc3325f259a8d9dc9f2d24fc.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G4-1-urgent-4-nor-77479-gent-5-→-urgent-5-→-resume--chromium/videos/page@a874013e999e5006854a7df4d490f34a.webm"
                     }
                   ]
                 }
@@ -1752,18 +1748,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4938,
+                  "duration": 5071,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:59:16.909Z",
+                  "startTime": "2026-12-15T15:14:04.062Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G4-2-no-normal-wa-0dd43-k-data-seq-1–10-all-urgent--chromium/videos/page@c43a1f6ce06586a360a196137fc80d99.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G4-2-no-normal-wa-0dd43-k-data-seq-1–10-all-urgent--chromium/videos/page@80522598bf96b062aee4f5f68eb5dd02.webm"
                     }
                   ]
                 }
@@ -1792,18 +1788,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 7154,
+                  "duration": 7125,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:59:21.858Z",
+                  "startTime": "2026-12-15T15:14:09.145Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G5-1-fail2-→-OK-after-3-attempts-·-ok-→-1-attempt-chromium/videos/page@67dc4466acf0be70178670ab201f1eba.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G5-1-fail2-→-OK-after-3-attempts-·-ok-→-1-attempt-chromium/videos/page@0f496595504b99976f0311038a125bf9.webm"
                     }
                   ]
                 }
@@ -1832,18 +1828,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5928,
+                  "duration": 6050,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:59:29.023Z",
+                  "startTime": "2026-12-15T15:14:16.283Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G5-2-poison-→-ERR-0e739-ch-done-·-resubmit-new-item-chromium/videos/page@55516552bad95e7393c7022a7ca95404.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G5-2-poison-→-ERR-0e739-ch-done-·-resubmit-new-item-chromium/videos/page@9d3e6ccde4c9dbf4fef2240a183c0c58.webm"
                     }
                   ]
                 }
@@ -1872,23 +1868,23 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 8391,
+                  "duration": 8511,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:59:34.962Z",
+                  "startTime": "2026-12-15T15:14:22.346Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G6-1-P-n-199-and--bc9b5--60-·-telemetry-pending-200-chromium/videos/page@a782dc43c220a57e8515141a64c8cefb.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G6-1-P-n-199-and--bc9b5--60-·-telemetry-pending-200-chromium/videos/page@44507344f7f7a50500a6aaf7995fdf21.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G6-1-P-n-199-and--bc9b5--60-·-telemetry-pending-200-chromium/videos/page@b73dad8ba05c8618f52461a248ed3cdc.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G6-1-P-n-199-and--bc9b5--60-·-telemetry-pending-200-chromium/videos/page@fbb4068e0ff2ec6f8bbb693727cb65ee.webm"
                     }
                   ]
                 }
@@ -1922,12 +1918,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5196,
+                  "duration": 5223,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:59:43.370Z",
+                  "startTime": "2026-12-15T15:14:30.872Z",
                   "annotations": [
                     {
                       "type": "note",
@@ -1938,7 +1934,7 @@
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G6-2-queue-full-p-e1d2a-mal-9-→-429-Retry-After-120-chromium/videos/page@09d1fed651f5c91a3fcdabbfe60bebb3.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G6-2-queue-full-p-e1d2a-mal-9-→-429-Retry-After-120-chromium/videos/page@f515c89c32d4f7d8bc6dc4c8ca8f01e0.webm"
                     }
                   ]
                 }
@@ -1967,18 +1963,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 8414,
+                  "duration": 8381,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:59:48.584Z",
+                  "startTime": "2026-12-15T15:14:36.112Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G8-1-override-rea-e3a2e-·-data-original-status-WARN-chromium/videos/page@c12515ac92082b79d333a0a29eb9ad49.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G8-1-override-rea-e3a2e-·-data-original-status-WARN-chromium/videos/page@3847bdd0e2eb0d36b86b3593123d46b1.webm"
                     }
                   ]
                 }
@@ -2007,18 +2003,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4434,
+                  "duration": 4492,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T13:59:57.017Z",
+                  "startTime": "2026-12-15T15:14:44.504Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G8-2-staff1-canno-a8d5a-n-·-POST-api-override-→-403-chromium/videos/page@425f4dc0ea44fe84432a0f1a21f0986c.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G8-2-staff1-canno-a8d5a-n-·-POST-api-override-→-403-chromium/videos/page@6511907cab99452526624d75f0d082f5.webm"
                     }
                   ]
                 }
@@ -2047,18 +2043,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 9304,
+                  "duration": 9173,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T14:00:01.462Z",
+                  "startTime": "2026-12-15T15:14:49.010Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G9-1-ok-rate-INVA-87793-1-70-0-→-80-0-·-U2-NA-none--chromium/videos/page@635e91e00fec769ace3fe713105fa441.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G9-1-ok-rate-INVA-87793-1-70-0-→-80-0-·-U2-NA-none--chromium/videos/page@a56a84816c9b290a113d7df135d3764c.webm"
                     }
                   ]
                 }
@@ -2087,18 +2083,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 17402,
+                  "duration": 17322,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T14:00:10.778Z",
+                  "startTime": "2026-12-15T15:14:58.198Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G9-2-half-up-at-t-00ec4-123-WARN-69-25-→-69-3-·-red-chromium/videos/page@de31200f81a3577df23ffcea36584424.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G9-2-half-up-at-t-00ec4-123-WARN-69-25-→-69-3-·-red-chromium/videos/page@3186f2b07cf66e50222fa9ba50de8475.webm"
                     }
                   ]
                 }
@@ -2127,18 +2123,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 7041,
+                  "duration": 6941,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T14:00:28.191Z",
+                  "startTime": "2026-12-15T15:15:15.532Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G10-1-0-1-below-t-7b10e--51-OK-22-WARN-→-69-9-·-red-chromium/videos/page@c367b0efd82320c1fb6899eea353406e.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G10-1-0-1-below-t-7b10e--51-OK-22-WARN-→-69-9-·-red-chromium/videos/page@236b08e782e196d880e5f4ae4add8c35.webm"
                     }
                   ]
                 }
@@ -2167,18 +2163,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 5495,
+                  "duration": 5486,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T14:00:35.244Z",
+                  "startTime": "2026-12-15T15:15:22.499Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G10-2-at-the-threshold-7-OK-3-WARN-→-70-0-·-none-chromium/videos/page@914c0a7f142b4fbce9c1b3f4a4f9d853.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G10-2-at-the-threshold-7-OK-3-WARN-→-70-0-·-none-chromium/videos/page@9c230909496340bc0ee49743864aa029.webm"
                     }
                   ]
                 }
@@ -2207,18 +2203,18 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 6844,
+                  "duration": 6907,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T14:00:40.752Z",
+                  "startTime": "2026-12-15T15:15:27.998Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G10-3-0-1-above-t-88b17-47-OK-20-WARN-→-70-1-·-none-chromium/videos/page@05e204332c74288eb383572cd869702b.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G10-3-0-1-above-t-88b17-47-OK-20-WARN-→-70-1-·-none-chromium/videos/page@5be2c016980cc6a68282c8e75a18f53e.webm"
                     }
                   ]
                 }
@@ -2252,12 +2248,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 7534,
+                  "duration": 7530,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T14:00:47.608Z",
+                  "startTime": "2026-12-15T15:15:34.916Z",
                   "annotations": [
                     {
                       "type": "note",
@@ -2268,7 +2264,7 @@
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G11-1-CSV-header--dc40a-ate-·-every-cell-report-row-chromium/videos/page@a352357a653506378224f69c4d43f46f.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G11-1-CSV-header--dc40a-ate-·-every-cell-report-row-chromium/videos/page@0217893a21af455f06c61a0c89abb187.webm"
                     }
                   ]
                 }
@@ -2297,33 +2293,33 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 11421,
+                  "duration": 11510,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T14:00:55.154Z",
+                  "startTime": "2026-12-15T15:15:42.458Z",
                   "annotations": [],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G12-1-roles-staff-20581-port-·-reviewer1-both-units-chromium/videos/page@951bf1a241d54a272608a2ea1e06fbf7.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G12-1-roles-staff-20581-port-·-reviewer1-both-units-chromium/videos/page@76c62c0f040a7b8b8b66c4c4e5a90a9d.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G12-1-roles-staff-20581-port-·-reviewer1-both-units-chromium/videos/page@79050af641667f7822fded86e86689de.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G12-1-roles-staff-20581-port-·-reviewer1-both-units-chromium/videos/page@0b38cb2a99ee1ce250ab3c3205821ab7.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G12-1-roles-staff-20581-port-·-reviewer1-both-units-chromium/videos/page@a06e8b9ec727e08f018c9341a755c0c7.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G12-1-roles-staff-20581-port-·-reviewer1-both-units-chromium/videos/page@5ff62ad6963f777c7bc827e0ac0e1519.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G12-1-roles-staff-20581-port-·-reviewer1-both-units-chromium/videos/page@e45fda571224482d7d98b6a2399ce611.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-G12-1-roles-staff-20581-port-·-reviewer1-both-units-chromium/videos/page@4904bef18ffa0953e7f6ef1d78891a49.webm"
                     }
                   ]
                 }
@@ -2346,7 +2342,7 @@
               "annotations": [
                 {
                   "type": "note",
-                  "description": "telemetry: 172.18.0.3:8201=15/up 172.18.0.4:8101=15/up"
+                  "description": "telemetry: 172.18.0.2:8101=15/up 172.18.0.3:8201=15/up"
                 }
               ],
               "expectedStatus": "passed",
@@ -2357,28 +2353,28 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 7986,
+                  "duration": 7928,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T14:01:06.589Z",
+                  "startTime": "2026-12-15T15:15:53.982Z",
                   "annotations": [
                     {
                       "type": "note",
-                      "description": "telemetry: 172.18.0.3:8201=15/up 172.18.0.4:8101=15/up"
+                      "description": "telemetry: 172.18.0.2:8101=15/up 172.18.0.3:8201=15/up"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-LB-1-30-items-→-2-05cd2-eams-last-field-STUDENT-TAG-chromium/videos/page@e994cd8c0f8c6a490ee32a25a30ebcbc.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-LB-1-30-items-→-2-05cd2-eams-last-field-STUDENT-TAG-chromium/videos/page@70e2d3e39d827537d2473c850f33cf6f.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-LB-1-30-items-→-2-05cd2-eams-last-field-STUDENT-TAG-chromium/videos/page@3ca8e04443618de7f44f442978845f61.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-LB-1-30-items-→-2-05cd2-eams-last-field-STUDENT-TAG-chromium/videos/page@9ba5f56d6ae89153665309232b72271a.webm"
                     }
                   ]
                 }
@@ -2405,7 +2401,7 @@
                 },
                 {
                   "type": "note",
-                  "description": "telemetry: 172.18.0.3:8201=0/down 172.18.0.4:8101=21/up"
+                  "description": "telemetry: 172.18.0.2:8101=21/up 172.18.0.3:8201=0/down"
                 }
               ],
               "expectedStatus": "passed",
@@ -2416,12 +2412,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 43468,
+                  "duration": 44017,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T14:01:14.586Z",
+                  "startTime": "2026-12-15T15:16:01.927Z",
                   "annotations": [
                     {
                       "type": "note",
@@ -2429,19 +2425,19 @@
                     },
                     {
                       "type": "note",
-                      "description": "telemetry: 172.18.0.3:8201=0/down 172.18.0.4:8101=21/up"
+                      "description": "telemetry: 172.18.0.2:8101=21/up 172.18.0.3:8201=0/down"
                     }
                   ],
                   "attachments": [
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-FO-1-stop-mock-ai-da72d-ck-ai-1-down-·-mock-ai-0-up-chromium/videos/page@2e35e9c66d18fccbad17c95f4b4511b1.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-FO-1-stop-mock-ai-da72d-ck-ai-1-down-·-mock-ai-0-up-chromium/videos/page@5be5472110fd06b502d6dcb2e936feb5.webm"
                     },
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-FO-1-stop-mock-ai-da72d-ck-ai-1-down-·-mock-ai-0-up-chromium/videos/page@94c0e7669ae536e044fc3b304f483680.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-FO-1-stop-mock-ai-da72d-ck-ai-1-down-·-mock-ai-0-up-chromium/videos/page@fd6327b0abf1afffdf440e049015c8b9.webm"
                     }
                   ]
                 }
@@ -2475,7 +2471,7 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 360103,
+                  "duration": 358446,
                   "errors": [],
                   "stdout": [
                     {
@@ -2484,7 +2480,7 @@
                   ],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-15T14:01:58.075Z",
+                  "startTime": "2026-12-15T15:16:45.976Z",
                   "annotations": [
                     {
                       "type": "note",
@@ -2500,7 +2496,7 @@
                     {
                       "name": "video",
                       "contentType": "video/webm",
-                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-BUG-1-BUG-MODE-1--3fd45-rules-of-R1–R4-·-G3–G6-fail-chromium/videos/page@4c36ac79afd0ac62af219c3ea966989a.webm"
+                      "path": "/workspace/plans/repo-16a/hw/test/e2e/test-results/rules-TC-BUG-1-BUG-MODE-1--3fd45-rules-of-R1–R4-·-G3–G6-fail-chromium/videos/page@73df9b4be5828841779664feacaaf24b.webm"
                     }
                   ]
                 }
@@ -2518,8 +2514,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-15T13:56:12.887Z",
-    "duration": 705560.765,
+    "startTime": "2026-12-15T15:10:58.118Z",
+    "duration": 706571.515,
     "expected": 48,
     "skipped": 0,
     "unexpected": 0,
