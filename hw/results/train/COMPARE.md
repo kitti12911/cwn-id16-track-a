@@ -30,17 +30,15 @@
 
 ## 3. รายการของชุดวัดผลลับที่โมเดลที่เทรนตอบผิด (M4b · ไม่เกิน 10 รายการ อย่างน้อย 3)
 
-<!-- NOTE: causes below are the picker's first guess. Look at every image on the contact sheet, fix the cause column, swap ids that look right for reserves in m4b.json, then delete this note. -->
+เลือกจาก `results/quality/predictions.jsonl` โดยดูภาพขนาดเต็มทีละรายการ (20 รายการที่น่าสงสัย) ร่วมกับรูปแบบความผิดบน validation: ทั้ง 7 รายการที่ผิดบน validation เป็นกรณีที่เฉลยนับ `rbc` เพียง 0–7 ขณะที่โมเดลนับ 13–18 (ผู้ทำเฉลยไม่ได้ตีกรอบเม็ดเลือดแดงทุกเม็ด โดยเฉพาะเม็ดที่ซ้อนกัน) · จึงเลือกภาพที่เม็ดเลือดแดงเกาะกลุ่มซ้อนกันมาก และโมเดลตอบ `OK`:
 
-เลือกจาก `results/quality/predictions.jsonl` โดยดูภาพทีละรายการ · จัดกลุ่มตามสาเหตุ:
-
-| # | `id` | กลุ่มสาเหตุ | โมเดลที่เทรนตอบ | Baseline ตอบ | สัญญาณที่พบ |
+| # | `id` | กลุ่มสาเหตุ | โมเดลที่เทรนตอบ | Baseline ตอบ | สัญญาณที่พบ (ดูจากภาพ) |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | `98c6dfe7` | 1. กรอบ conf ใกล้ threshold (±0.05 แล้วสถานะเปลี่ยน) | `rbc11 wbc1 plt0 OK` | `rbc809 wbc44 plt3 INVALID` | flip, baseline differs |
-| 2 | `47ec7949` | 1. กรอบ conf ใกล้ threshold (±0.05 แล้วสถานะเปลี่ยน) | `rbc9 wbc1 plt0 OK` | `rbc213 wbc40 plt0 INVALID` | flip, baseline differs |
-| 3 | `2c8772b6` | 2. จำแนกคลาสผิดหรือวัตถุซ้อนทับ (ไม่ไวต่อ threshold) | `rbc16 wbc1 plt0 OK` | `rbc291 wbc17 plt0 INVALID` | stable, baseline differs |
+| 1 | `c173a7fd` | 1. เม็ดเลือดแดงซ้อนกัน · เฉลยมักนับ `rbc` น้อยกว่าที่เห็น (R3) | `rbc13 wbc1 plt3 OK` | `rbc124 wbc37 plt0 INVALID` | เม็ดเลือดแดงเกาะเป็นแพยาว ขอบไม่แยกกัน · `plt` 3 ใกล้เกณฑ์ 4 ของ R2 |
+| 2 | `f92bd6a4` | 1. เม็ดเลือดแดงซ้อนกัน · เฉลยมักนับ `rbc` น้อยกว่าที่เห็น (R3) | `rbc23 wbc1 plt2 OK` | `rbc43 wbc32 plt0 INVALID` | เม็ดเลือดแดงซ้อนเป็นกลุ่มใหญ่ทางซ้ายและบน นับแยกเม็ดยาก |
+| 3 | `0f737aa9` | 1. เม็ดเลือดแดงซ้อนกัน · เฉลยมักนับ `rbc` น้อยกว่าที่เห็น (R3) | `rbc15 wbc1 plt1 OK` | `rbc274 wbc34 plt0 INVALID` | เม็ดเลือดแดงซ้อนกันรอบเม็ดเลือดขาวและมุมขวาบน |
 
-สรุปกลุ่มสาเหตุ: กลุ่ม 1 = 2 รายการ · กลุ่ม 2 = 1 รายการ
+สรุปกลุ่มสาเหตุ: กลุ่ม 1 = 3 รายการ · ความมั่นใจต่ำ: เลือกจากรูปแบบความผิดบน validation ไม่ได้เห็นความผิดชัดในภาพ
 
 ## 4. Overfitting (M4c) · อ้างตัวเลขจาก `train-log.csv` และ `val-log.csv`
 
